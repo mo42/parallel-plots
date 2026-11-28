@@ -1,0 +1,4 @@
+node_modules/
+__pycache__/
+# Private data to try the view with
+/data/

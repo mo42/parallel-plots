@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parallel-plots: household inventory</title>
+  <link rel="stylesheet" href="../parallel-plots.css">
+  <link rel="stylesheet" href="example.css">
+</head>
+<body>
+  <main>
+    <h1>Household inventory</h1>
+    <p class="hint">
+      A made-up inventory of 325 things in a home. Drag a dimension by its ⠿
+      handle to reorder · click segments or ribbons to filter · brush across a
+      histogram · “○ colour” colours the items by that dimension.
+      Other examples: <a href="nobel.html">Nobel laureates</a>, <a href="movielens.html">MovieLens</a>, <a href="minimal.html">minimal</a>,
+      <a href="compare.html">comparing designs</a>.
+    </p>
+    <div class="card"><div id="plots"></div></div>
+    <div class="card" id="selection"></div>
+  </main>
+
+  <script src="../vendor/d3.min.js"></script>
+  <script src="../parallel-plots.js"></script>
+  <script>
+    // Dimensions are listed explicitly here to set labels, the order of the
+    // chips and the value scale. Without `dimensions`, they are inferred.
+    const dimensions = [
+      { key: 'category', label: 'Category', type: 'categorical' },
+      { key: 'room', label: 'Room', type: 'categorical' },
+      { key: 'container', label: 'Container', type: 'categorical' },
+      { key: 'value', label: 'Value (€)', type: 'number', scale: 'symlog' },
+      { key: 'purchased', label: 'Purchased', type: 'date' },
+      { key: 'quantity', label: 'Quantity', type: 'number' },
+      // A derived dimension: `value` computes it from the item.
+      {
+        key: 'age',
+        label: 'Age (years)',
+        type: 'number',
+        value: item => item.purchased
+          ? (Date.parse('2026-01-01') - Date.parse(item.purchased)) / 3.156e10
+          : null,
+      },
+    ]
+
+    const selection = document.getElementById('selection')
+
+    function showSelection (items) {
+      selection.replaceChildren()
+      const h = document.createElement('h2')
+      h.textContent = `Selected (${items.length})`
+      const ul = document.createElement('ul')
+      for (const item of items.slice(0, 120)) {
+        const li = document.createElement('li')
+        li.textContent = `${item.name} · ${item.room || '?'}`
+        ul.appendChild(li)
+      }
+      selection.append(h, ul)
+      if (items.length > 120) selection.append(`… and ${items.length - 120} more`)
+    }
+
+    fetch('data/household.json')
+      .then(r => {
+        if (!r.ok) throw new Error(`${r.status} ${r.statusText}`)
+        return r.json()
+      })
+      .then(items => {
+        window.plots = createParallelPlots(document.getElementById('plots'), items, {
+          dimensions,
+          active: ['category', 'room', 'container', 'value', 'purchased'],
+          id: item => item.id,
+          describe: item => item.name,
+          designSelector: true, // let the reader switch between designs
+          onChange: showSelection,
+        })
+      })
+      .catch(err => {
+        const p = document.createElement('p')
+        p.className = 'error'
+        p.textContent = `Could not load the data: ${err.message}. ` +
+          'Serve the repository over HTTP (see README.md); file:// URLs cannot fetch JSON.'
+        document.getElementById('plots').appendChild(p)
+      })
+  </script>
+</body>
+</html>

@@ -1,0 +1,3194 @@
+[
+ {
+  "id": 1,
+  "name": "Camera",
+  "category": [
+   "electronics",
+   "sports"
+  ],
+  "room": "Bedroom",
+  "container": "Drawer",
+  "value": 51.06,
+  "purchased": "2024-05-25",
+  "quantity": 3
+ },
+ {
+  "id": 2,
+  "name": "Novel",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 48.37,
+  "purchased": "2018-10-20",
+  "quantity": 2
+ },
+ {
+  "id": 3,
+  "name": "Socket set",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 33.19,
+  "purchased": "2014-04-17",
+  "quantity": 4
+ },
+ {
+  "id": 4,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 27.8,
+  "purchased": "2024-09-25",
+  "quantity": 1
+ },
+ {
+  "id": 5,
+  "name": "Novel",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 3.54,
+  "purchased": "2020-07-17",
+  "quantity": 1
+ },
+ {
+  "id": 6,
+  "name": "Yoga mat",
+  "category": "sports",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 11.93,
+  "quantity": 1
+ },
+ {
+  "id": 7,
+  "name": "Baking tray",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "value": 115.76,
+  "quantity": 3
+ },
+ {
+  "id": 8,
+  "name": "Picture frame",
+  "category": "decoration",
+  "room": "Bedroom",
+  "container": "Shelf",
+  "value": 85.37,
+  "purchased": "2018-06-03",
+  "quantity": 1
+ },
+ {
+  "id": 9,
+  "name": "Saw",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 62.87,
+  "quantity": 3
+ },
+ {
+  "id": 10,
+  "name": "Warranty card",
+  "category": "document",
+  "room": "Study",
+  "container": "Drawer",
+  "purchased": "2014-10-02",
+  "quantity": 2
+ },
+ {
+  "id": 11,
+  "name": "Card game",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 191.78,
+  "purchased": "2014-07-28",
+  "quantity": 2
+ },
+ {
+  "id": 12,
+  "name": "Rice cooker",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 15.53,
+  "quantity": 1
+ },
+ {
+  "id": 13,
+  "name": "Sleeping bag",
+  "category": "sports",
+  "room": "Basement",
+  "container": "Box",
+  "value": 326.75,
+  "purchased": "2012-07-28",
+  "quantity": 1
+ },
+ {
+  "id": 14,
+  "name": "Card game",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 32.48,
+  "purchased": "2014-07-27",
+  "quantity": 2
+ },
+ {
+  "id": 15,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 46.92,
+  "quantity": 3
+ },
+ {
+  "id": 16,
+  "name": "Atlas",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 12.44,
+  "quantity": 1
+ },
+ {
+  "id": 17,
+  "name": "Tax return",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2017-05-21",
+  "quantity": 6
+ },
+ {
+  "id": 18,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Attic",
+  "container": "Box",
+  "value": 248.87,
+  "purchased": "2018-04-11",
+  "quantity": 1
+ },
+ {
+  "id": 19,
+  "name": "Comic",
+  "category": [
+   "book",
+   "toy"
+  ],
+  "room": "Living room",
+  "container": "Bookshelf",
+  "purchased": "2016-06-04",
+  "quantity": 3
+ },
+ {
+  "id": 20,
+  "name": "Tennis racket",
+  "category": "sports",
+  "room": "Hallway",
+  "value": 24.16,
+  "purchased": "2020-11-26",
+  "quantity": 1
+ },
+ {
+  "id": 21,
+  "name": "Ski goggles",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 10.72,
+  "purchased": "2024-12-05",
+  "quantity": 1
+ },
+ {
+  "id": 22,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Box",
+  "value": 26.09,
+  "purchased": "2019-06-12",
+  "quantity": 1
+ },
+ {
+  "id": 23,
+  "name": "Insurance policy",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2016-03-22",
+  "quantity": 4
+ },
+ {
+  "id": 24,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 10.2,
+  "purchased": "2015-04-08",
+  "quantity": 4
+ },
+ {
+  "id": 25,
+  "name": "Coffee grinder",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 114.2,
+  "purchased": "2012-01-04",
+  "quantity": 1
+ },
+ {
+  "id": 26,
+  "name": "Game console",
+  "category": [
+   "electronics",
+   "toy"
+  ],
+  "room": "Living room",
+  "container": "Box",
+  "value": 68.77,
+  "purchased": "2014-07-24",
+  "quantity": 1
+ },
+ {
+  "id": 27,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 9.14,
+  "quantity": 1
+ },
+ {
+  "id": 28,
+  "name": "E-reader",
+  "category": [
+   "electronics",
+   "book"
+  ],
+  "room": "Living room",
+  "value": 1219.24,
+  "purchased": "2012-04-25",
+  "quantity": 1
+ },
+ {
+  "id": 29,
+  "name": "Sleeping bag",
+  "category": "sports",
+  "room": "Attic",
+  "value": 97.3,
+  "purchased": "2019-05-28",
+  "quantity": 1
+ },
+ {
+  "id": 30,
+  "name": "Charger",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Box",
+  "value": 129.82,
+  "quantity": 1
+ },
+ {
+  "id": 31,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 199.53,
+  "purchased": "2019-12-19",
+  "quantity": 4
+ },
+ {
+  "id": 32,
+  "name": "Football",
+  "category": "sports",
+  "room": "Basement",
+  "value": 85.51,
+  "quantity": 2
+ },
+ {
+  "id": 33,
+  "name": "Rental contract",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2020-02-21",
+  "quantity": 1
+ },
+ {
+  "id": 34,
+  "name": "Monitor",
+  "category": "electronics",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 83.62,
+  "purchased": "2015-05-05",
+  "quantity": 2
+ },
+ {
+  "id": 35,
+  "name": "Comic",
+  "category": [
+   "book",
+   "toy"
+  ],
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 9.44,
+  "quantity": 1
+ },
+ {
+  "id": 36,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Hallway",
+  "container": "Shelf",
+  "value": 108.97,
+  "purchased": "2018-07-15",
+  "quantity": 1
+ },
+ {
+  "id": 37,
+  "name": "Atlas",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 36.56,
+  "purchased": "2015-05-04",
+  "quantity": 2
+ },
+ {
+  "id": 38,
+  "name": "Novel",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 8.04,
+  "purchased": "2023-10-09",
+  "quantity": 2
+ },
+ {
+  "id": 39,
+  "name": "Laptop",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 396.05,
+  "purchased": "2013-12-23",
+  "quantity": 6
+ },
+ {
+  "id": 40,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Box",
+  "value": 22.72,
+  "purchased": "2018-06-29",
+  "quantity": 3
+ },
+ {
+  "id": 41,
+  "name": "Passport",
+  "category": "document",
+  "room": "Study",
+  "container": "Drawer",
+  "purchased": "2022-03-19",
+  "quantity": 1
+ },
+ {
+  "id": 42,
+  "name": "Cast iron pan",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 163.8,
+  "purchased": "2017-08-28",
+  "quantity": 1
+ },
+ {
+  "id": 43,
+  "name": "Pliers",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 72.26,
+  "purchased": "2017-03-05",
+  "quantity": 3
+ },
+ {
+  "id": 44,
+  "name": "Game console",
+  "category": [
+   "electronics",
+   "toy"
+  ],
+  "room": "Study",
+  "container": "Drawer",
+  "value": 447.42,
+  "quantity": 6
+ },
+ {
+  "id": 45,
+  "name": "Insurance policy",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2017-04-26",
+  "quantity": 1
+ },
+ {
+  "id": 46,
+  "name": "Poster",
+  "category": "decoration",
+  "room": "Attic",
+  "container": "Box",
+  "value": 48.25,
+  "purchased": "2022-05-05",
+  "quantity": 1
+ },
+ {
+  "id": 47,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 54.14,
+  "purchased": "2019-12-31",
+  "quantity": 1
+ },
+ {
+  "id": 48,
+  "name": "Bicycle helmet",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 253.16,
+  "purchased": "2014-06-24",
+  "quantity": 4
+ },
+ {
+  "id": 49,
+  "name": "Toaster",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 32.97,
+  "quantity": 6
+ },
+ {
+  "id": 50,
+  "name": "Game console",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 681.93,
+  "purchased": "2023-03-19",
+  "quantity": 1
+ },
+ {
+  "id": 51,
+  "name": "Card game",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 35.08,
+  "purchased": "2012-10-06",
+  "quantity": 2
+ },
+ {
+  "id": 52,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Shelf",
+  "value": 119.59,
+  "purchased": "2016-05-17",
+  "quantity": 4
+ },
+ {
+  "id": 53,
+  "name": "Building blocks",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Box",
+  "value": 174.46,
+  "purchased": "2020-02-18",
+  "quantity": 2
+ },
+ {
+  "id": 54,
+  "name": "Comic",
+  "category": [
+   "book",
+   "toy"
+  ],
+  "room": "Study",
+  "value": 54.46,
+  "quantity": 1
+ },
+ {
+  "id": 55,
+  "name": "Building blocks",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Shelf",
+  "value": 135.27,
+  "purchased": "2012-12-23",
+  "quantity": 3
+ },
+ {
+  "id": 56,
+  "name": "Saw",
+  "category": "tool",
+  "room": "Garage",
+  "value": 146.15,
+  "purchased": "2019-08-10",
+  "quantity": 1
+ },
+ {
+  "id": 57,
+  "name": "Ski goggles",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 215.57,
+  "purchased": "2014-11-08",
+  "quantity": 1
+ },
+ {
+  "id": 58,
+  "name": "Poster",
+  "category": "decoration",
+  "room": "Living room",
+  "value": 7.3,
+  "purchased": "2016-09-17",
+  "quantity": 2
+ },
+ {
+  "id": 59,
+  "name": "Kettle",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 49.39,
+  "purchased": "2016-09-02",
+  "quantity": 1
+ },
+ {
+  "id": 60,
+  "name": "Atlas",
+  "category": "book",
+  "room": "Living room",
+  "container": "Box",
+  "value": 24.12,
+  "purchased": "2020-02-16",
+  "quantity": 4
+ },
+ {
+  "id": 61,
+  "name": "Climbing rope",
+  "category": "sports",
+  "room": "Attic",
+  "container": "Box",
+  "value": 131.05,
+  "purchased": "2021-11-12",
+  "quantity": 1
+ },
+ {
+  "id": 62,
+  "name": "Biography",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 36.56,
+  "purchased": "2023-05-13",
+  "quantity": 1
+ },
+ {
+  "id": 63,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 24.45,
+  "quantity": 6
+ },
+ {
+  "id": 64,
+  "name": "Travel guide",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 9.15,
+  "quantity": 1
+ },
+ {
+  "id": 65,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Drawer",
+  "value": 650.32,
+  "quantity": 6
+ },
+ {
+  "id": 66,
+  "name": "Building blocks",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 6.25,
+  "purchased": "2019-04-01",
+  "quantity": 1
+ },
+ {
+  "id": 67,
+  "name": "Spirit level",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 5.79,
+  "purchased": "2013-07-26",
+  "quantity": 1
+ },
+ {
+  "id": 68,
+  "name": "Hammer",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 11.16,
+  "purchased": "2020-02-11",
+  "quantity": 1
+ },
+ {
+  "id": 69,
+  "name": "Climbing rope",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 150.24,
+  "purchased": "2019-11-28",
+  "quantity": 2
+ },
+ {
+  "id": 70,
+  "name": "Rice cooker",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 43.2,
+  "quantity": 2
+ },
+ {
+  "id": 71,
+  "name": "Camera",
+  "category": [
+   "electronics",
+   "sports"
+  ],
+  "room": "Study",
+  "container": "Shelf",
+  "value": 68.91,
+  "quantity": 1
+ },
+ {
+  "id": 72,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Drawer",
+  "value": 21.39,
+  "purchased": "2024-03-22",
+  "quantity": 3
+ },
+ {
+  "id": 73,
+  "name": "Winter jacket",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 112.99,
+  "quantity": 1
+ },
+ {
+  "id": 74,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 45.44,
+  "purchased": "2016-09-17",
+  "quantity": 6
+ },
+ {
+  "id": 75,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "quantity": 1
+ },
+ {
+  "id": 76,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 185.3,
+  "purchased": "2017-07-28",
+  "quantity": 4
+ },
+ {
+  "id": 77,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 18.69,
+  "purchased": "2017-10-08",
+  "quantity": 1
+ },
+ {
+  "id": 78,
+  "name": "Yoga mat",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 90.52,
+  "quantity": 4
+ },
+ {
+  "id": 79,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 14.17,
+  "purchased": "2019-08-28",
+  "quantity": 2
+ },
+ {
+  "id": 80,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 42.8,
+  "purchased": "2021-04-04",
+  "quantity": 1
+ },
+ {
+  "id": 81,
+  "name": "Biography",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 37.94,
+  "purchased": "2014-09-19",
+  "quantity": 1
+ },
+ {
+  "id": 82,
+  "name": "Biography",
+  "category": "book",
+  "room": "Living room",
+  "value": 23.05,
+  "purchased": "2012-01-28",
+  "quantity": 1
+ },
+ {
+  "id": 83,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "value": 9.94,
+  "quantity": 3
+ },
+ {
+  "id": 84,
+  "name": "Novel",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 14.35,
+  "quantity": 6
+ },
+ {
+  "id": 85,
+  "name": "Charger",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Drawer",
+  "value": 23.93,
+  "purchased": "2015-08-21",
+  "quantity": 1
+ },
+ {
+  "id": 86,
+  "name": "Warranty card",
+  "category": [
+   "document",
+   "electronics"
+  ],
+  "room": "Study",
+  "container": "Folder",
+  "quantity": 1
+ },
+ {
+  "id": 87,
+  "name": "Picture frame",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Box",
+  "purchased": "2020-11-12",
+  "quantity": 1
+ },
+ {
+  "id": 88,
+  "name": "Wool sweater",
+  "category": "clothing",
+  "room": "Attic",
+  "container": "Box",
+  "value": 26.82,
+  "purchased": "2015-06-20",
+  "quantity": 2
+ },
+ {
+  "id": 89,
+  "name": "Pliers",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 203.88,
+  "quantity": 4
+ },
+ {
+  "id": 90,
+  "name": "Tape measure",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 165.97,
+  "purchased": "2012-05-17",
+  "quantity": 1
+ },
+ {
+  "id": 91,
+  "name": "Easter decoration",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 114.16,
+  "purchased": "2017-09-08",
+  "quantity": 2
+ },
+ {
+  "id": 92,
+  "name": "Camera",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 1471.81,
+  "purchased": "2020-08-20",
+  "quantity": 1
+ },
+ {
+  "id": 93,
+  "name": "Passport",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2024-09-24",
+  "quantity": 1
+ },
+ {
+  "id": 94,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 21.79,
+  "purchased": "2019-10-16",
+  "quantity": 3
+ },
+ {
+  "id": 95,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Box",
+  "value": 142.2,
+  "purchased": "2014-08-14",
+  "quantity": 2
+ },
+ {
+  "id": 96,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Study",
+  "container": "Box",
+  "value": 22.71,
+  "purchased": "2023-08-02",
+  "quantity": 4
+ },
+ {
+  "id": 97,
+  "name": "Saw",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 37.99,
+  "purchased": "2019-12-23",
+  "quantity": 1
+ },
+ {
+  "id": 98,
+  "name": "Baking tray",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 114.0,
+  "purchased": "2016-12-20",
+  "quantity": 1
+ },
+ {
+  "id": 99,
+  "name": "Knife set",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "purchased": "2013-02-01",
+  "quantity": 2
+ },
+ {
+  "id": 100,
+  "name": "Travel guide",
+  "category": "book",
+  "room": "Living room",
+  "container": "Box",
+  "value": 9.56,
+  "purchased": "2016-09-22",
+  "quantity": 2
+ },
+ {
+  "id": 101,
+  "name": "Rain coat",
+  "category": "clothing",
+  "room": "Hallway",
+  "container": "Box",
+  "value": 101.39,
+  "purchased": "2020-12-31",
+  "quantity": 1
+ },
+ {
+  "id": 102,
+  "name": "Stud finder",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 164.34,
+  "quantity": 1
+ },
+ {
+  "id": 103,
+  "name": "Baking tray",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 202.29,
+  "purchased": "2017-11-26",
+  "quantity": 4
+ },
+ {
+  "id": 104,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Hallway",
+  "container": "Wardrobe",
+  "purchased": "2016-07-13",
+  "quantity": 1
+ },
+ {
+  "id": 105,
+  "name": "Building blocks",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 29.45,
+  "purchased": "2018-09-17",
+  "quantity": 1
+ },
+ {
+  "id": 106,
+  "name": "Gloves",
+  "category": "clothing",
+  "room": "Attic",
+  "container": "Wardrobe",
+  "value": 129.95,
+  "purchased": "2023-02-03",
+  "quantity": 1
+ },
+ {
+  "id": 107,
+  "name": "Socket set",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 24.04,
+  "purchased": "2015-07-25",
+  "quantity": 1
+ },
+ {
+  "id": 108,
+  "name": "Camera",
+  "category": [
+   "electronics",
+   "sports"
+  ],
+  "room": "Study",
+  "value": 745.89,
+  "purchased": "2012-12-12",
+  "quantity": 1
+ },
+ {
+  "id": 109,
+  "name": "Ski goggles",
+  "category": "sports",
+  "room": "Basement",
+  "value": 13.92,
+  "purchased": "2015-04-30",
+  "quantity": 6
+ },
+ {
+  "id": 110,
+  "name": "Tape measure",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 127.13,
+  "purchased": "2014-12-07",
+  "quantity": 1
+ },
+ {
+  "id": 111,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 27.03,
+  "purchased": "2015-02-15",
+  "quantity": 1
+ },
+ {
+  "id": 112,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Living room",
+  "value": 7.9,
+  "purchased": "2022-08-23",
+  "quantity": 1
+ },
+ {
+  "id": 113,
+  "name": "Bicycle helmet",
+  "category": "sports",
+  "room": "Basement",
+  "value": 78.05,
+  "purchased": "2020-05-25",
+  "quantity": 1
+ },
+ {
+  "id": 114,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Hallway",
+  "container": "Box",
+  "value": 20.71,
+  "quantity": 1
+ },
+ {
+  "id": 115,
+  "name": "Stud finder",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 43.92,
+  "quantity": 1
+ },
+ {
+  "id": 116,
+  "name": "Vase",
+  "category": "decoration",
+  "room": "Attic",
+  "container": "Box",
+  "value": 101.33,
+  "purchased": "2024-08-19",
+  "quantity": 1
+ },
+ {
+  "id": 117,
+  "name": "Stud finder",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 93.83,
+  "purchased": "2016-05-14",
+  "quantity": 1
+ },
+ {
+  "id": 118,
+  "name": "Toaster",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 23.87,
+  "purchased": "2012-12-22",
+  "quantity": 2
+ },
+ {
+  "id": 119,
+  "name": "Tax return",
+  "category": "document",
+  "room": "Study",
+  "container": "Drawer",
+  "purchased": "2024-05-29",
+  "quantity": 1
+ },
+ {
+  "id": 120,
+  "name": "E-reader",
+  "category": [
+   "electronics",
+   "book"
+  ],
+  "room": "Study",
+  "container": "Drawer",
+  "value": 90.84,
+  "purchased": "2017-04-03",
+  "quantity": 2
+ },
+ {
+  "id": 121,
+  "name": "Tax return",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2015-07-05",
+  "quantity": 2
+ },
+ {
+  "id": 122,
+  "name": "Knife set",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "value": 119.55,
+  "purchased": "2020-09-19",
+  "quantity": 4
+ },
+ {
+  "id": 123,
+  "name": "Monitor",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Drawer",
+  "purchased": "2023-08-27",
+  "quantity": 2
+ },
+ {
+  "id": 124,
+  "name": "Teddy bear",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "value": 158.77,
+  "purchased": "2019-07-11",
+  "quantity": 6
+ },
+ {
+  "id": 125,
+  "name": "Poetry collection",
+  "category": "book",
+  "container": "Bookshelf",
+  "value": 58.13,
+  "purchased": "2014-11-29",
+  "quantity": 2
+ },
+ {
+  "id": 126,
+  "name": "Novel",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "purchased": "2023-03-24",
+  "quantity": 3
+ },
+ {
+  "id": 127,
+  "name": "Rental contract",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2021-11-16",
+  "quantity": 1
+ },
+ {
+  "id": 128,
+  "name": "Football",
+  "category": "sports",
+  "container": "Box",
+  "value": 20.93,
+  "purchased": "2020-11-21",
+  "quantity": 1
+ },
+ {
+  "id": 129,
+  "name": "Winter jacket",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 43.55,
+  "quantity": 1
+ },
+ {
+  "id": 130,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 105.06,
+  "purchased": "2020-07-25",
+  "quantity": 2
+ },
+ {
+  "id": 131,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Hallway",
+  "container": "Shelf",
+  "quantity": 1
+ },
+ {
+  "id": 132,
+  "name": "Sleeping bag",
+  "category": "sports",
+  "room": "Hallway",
+  "value": 103.36,
+  "purchased": "2012-10-23",
+  "quantity": 1
+ },
+ {
+  "id": 133,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 126.82,
+  "purchased": "2019-11-10",
+  "quantity": 1
+ },
+ {
+  "id": 134,
+  "name": "Football",
+  "category": "sports",
+  "room": "Garage",
+  "value": 290.38,
+  "quantity": 2
+ },
+ {
+  "id": 135,
+  "name": "Atlas",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 3.2,
+  "purchased": "2021-06-02",
+  "quantity": 3
+ },
+ {
+  "id": 136,
+  "name": "Poster",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Box",
+  "value": 10.84,
+  "purchased": "2021-01-01",
+  "quantity": 2
+ },
+ {
+  "id": 137,
+  "name": "Coffee grinder",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 10.69,
+  "quantity": 6
+ },
+ {
+  "id": 138,
+  "name": "Travel guide",
+  "category": "book",
+  "room": "Living room",
+  "value": 5.45,
+  "purchased": "2017-07-02",
+  "quantity": 1
+ },
+ {
+  "id": 139,
+  "name": "Teddy bear",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 125.22,
+  "purchased": "2012-10-17",
+  "quantity": 3
+ },
+ {
+  "id": 140,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 29.62,
+  "quantity": 4
+ },
+ {
+  "id": 141,
+  "name": "Coffee grinder",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 29.19,
+  "purchased": "2018-10-03",
+  "quantity": 1
+ },
+ {
+  "id": 142,
+  "name": "Blender",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 196.93,
+  "purchased": "2012-11-08",
+  "quantity": 1
+ },
+ {
+  "id": 143,
+  "name": "Dictionary",
+  "category": "book",
+  "container": "Bookshelf",
+  "value": 7.63,
+  "purchased": "2022-08-10",
+  "quantity": 3
+ },
+ {
+  "id": 144,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Box",
+  "purchased": "2018-04-19",
+  "quantity": 1
+ },
+ {
+  "id": 145,
+  "name": "Car manual",
+  "category": [
+   "document",
+   "document"
+  ],
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2013-06-23",
+  "quantity": 2
+ },
+ {
+  "id": 146,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Hallway",
+  "container": "Wardrobe",
+  "value": 197.44,
+  "purchased": "2022-11-10",
+  "quantity": 1
+ },
+ {
+  "id": 147,
+  "name": "Saw",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 24.47,
+  "quantity": 1
+ },
+ {
+  "id": 148,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Study",
+  "value": 7.15,
+  "quantity": 1
+ },
+ {
+  "id": 149,
+  "name": "Monitor",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Drawer",
+  "value": 21.92,
+  "purchased": "2023-02-10",
+  "quantity": 1
+ },
+ {
+  "id": 150,
+  "name": "Atlas",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 35.63,
+  "purchased": "2022-06-12",
+  "quantity": 3
+ },
+ {
+  "id": 151,
+  "name": "Passport",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "quantity": 1
+ },
+ {
+  "id": 152,
+  "name": "Biography",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 15.63,
+  "purchased": "2022-08-25",
+  "quantity": 3
+ },
+ {
+  "id": 153,
+  "name": "Hiking boots",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Drawer",
+  "value": 35.89,
+  "purchased": "2021-01-10",
+  "quantity": 1
+ },
+ {
+  "id": 154,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "purchased": "2017-12-04",
+  "quantity": 1
+ },
+ {
+  "id": 155,
+  "name": "Blender",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 238.4,
+  "purchased": "2015-05-08",
+  "quantity": 1
+ },
+ {
+  "id": 156,
+  "name": "Baking tray",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 276.41,
+  "purchased": "2012-09-09",
+  "quantity": 1
+ },
+ {
+  "id": 157,
+  "name": "Tape measure",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 23.81,
+  "purchased": "2020-12-24",
+  "quantity": 2
+ },
+ {
+  "id": 158,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 5.08,
+  "quantity": 4
+ },
+ {
+  "id": 159,
+  "name": "Kite",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 33.2,
+  "quantity": 4
+ },
+ {
+  "id": 160,
+  "name": "Hiking boots",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "purchased": "2022-12-26",
+  "quantity": 1
+ },
+ {
+  "id": 161,
+  "name": "Passport",
+  "category": "document",
+  "room": "Study",
+  "container": "Drawer",
+  "purchased": "2017-05-06",
+  "quantity": 2
+ },
+ {
+  "id": 162,
+  "name": "Laptop",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Drawer",
+  "value": 24.33,
+  "purchased": "2012-02-17",
+  "quantity": 1
+ },
+ {
+  "id": 163,
+  "name": "Tennis racket",
+  "category": "sports",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 295.56,
+  "quantity": 1
+ },
+ {
+  "id": 164,
+  "name": "Portable speaker",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 963.96,
+  "purchased": "2012-05-06",
+  "quantity": 1
+ },
+ {
+  "id": 165,
+  "name": "Tent",
+  "category": [
+   "sports",
+   "toy"
+  ],
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 68.37,
+  "quantity": 2
+ },
+ {
+  "id": 166,
+  "name": "Screwdriver set",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 79.25,
+  "purchased": "2021-01-21",
+  "quantity": 1
+ },
+ {
+  "id": 167,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Hallway",
+  "container": "Wardrobe",
+  "value": 47.5,
+  "purchased": "2018-06-26",
+  "quantity": 1
+ },
+ {
+  "id": 168,
+  "name": "Puzzle",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Box",
+  "value": 64.43,
+  "purchased": "2017-02-20",
+  "quantity": 1
+ },
+ {
+  "id": 169,
+  "name": "Tape measure",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 106.68,
+  "quantity": 2
+ },
+ {
+  "id": 170,
+  "name": "Model train",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "value": 54.93,
+  "purchased": "2017-08-22",
+  "quantity": 1
+ },
+ {
+  "id": 171,
+  "name": "Ski goggles",
+  "category": "sports",
+  "room": "Basement",
+  "value": 29.22,
+  "purchased": "2024-04-02",
+  "quantity": 2
+ },
+ {
+  "id": 172,
+  "name": "Passport",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2015-11-22",
+  "quantity": 2
+ },
+ {
+  "id": 173,
+  "name": "Novel",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 18.29,
+  "purchased": "2018-04-09",
+  "quantity": 3
+ },
+ {
+  "id": 174,
+  "name": "Model train",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Box",
+  "value": 61.55,
+  "purchased": "2014-10-02",
+  "quantity": 3
+ },
+ {
+  "id": 175,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "value": 11.58,
+  "purchased": "2018-06-02",
+  "quantity": 2
+ },
+ {
+  "id": 176,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Bedroom",
+  "container": "Drawer",
+  "value": 464.87,
+  "purchased": "2012-10-22",
+  "quantity": 2
+ },
+ {
+  "id": 177,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Basement",
+  "container": "Cupboard",
+  "value": 119.13,
+  "purchased": "2022-02-23",
+  "quantity": 1
+ },
+ {
+  "id": 178,
+  "name": "Sleeping bag",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 75.71,
+  "purchased": "2021-08-24",
+  "quantity": 1
+ },
+ {
+  "id": 179,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 6.45,
+  "purchased": "2017-11-01",
+  "quantity": 1
+ },
+ {
+  "id": 180,
+  "name": "Blender",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 107.08,
+  "purchased": "2019-03-13",
+  "quantity": 1
+ },
+ {
+  "id": 181,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 30.07,
+  "quantity": 2
+ },
+ {
+  "id": 182,
+  "name": "Picture frame",
+  "category": "decoration",
+  "room": "Hallway",
+  "container": "Shelf",
+  "value": 124.38,
+  "purchased": "2023-03-16",
+  "quantity": 1
+ },
+ {
+  "id": 183,
+  "name": "Cast iron pan",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "value": 178.34,
+  "quantity": 2
+ },
+ {
+  "id": 184,
+  "name": "Warranty card",
+  "category": [
+   "document",
+   "electronics"
+  ],
+  "room": "Study",
+  "container": "Drawer",
+  "purchased": "2024-09-02",
+  "quantity": 1
+ },
+ {
+  "id": 185,
+  "name": "Atlas",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 20.75,
+  "purchased": "2014-11-14",
+  "quantity": 1
+ },
+ {
+  "id": 186,
+  "name": "Tax return",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2012-06-09",
+  "quantity": 3
+ },
+ {
+  "id": 187,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Hallway",
+  "container": "Toolbox",
+  "value": 34.9,
+  "purchased": "2013-07-17",
+  "quantity": 1
+ },
+ {
+  "id": 188,
+  "name": "Coffee grinder",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "value": 9.54,
+  "quantity": 4
+ },
+ {
+  "id": 189,
+  "name": "Picture frame",
+  "category": "decoration",
+  "room": "Attic",
+  "container": "Box",
+  "value": 72.1,
+  "purchased": "2019-04-30",
+  "quantity": 1
+ },
+ {
+  "id": 190,
+  "name": "Warranty card",
+  "category": [
+   "document",
+   "electronics"
+  ],
+  "room": "Study",
+  "container": "Folder",
+  "quantity": 1
+ },
+ {
+  "id": 191,
+  "name": "Suit",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 24.45,
+  "purchased": "2015-07-05",
+  "quantity": 2
+ },
+ {
+  "id": 192,
+  "name": "Headphones",
+  "category": "electronics",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 96.56,
+  "purchased": "2015-09-21",
+  "quantity": 6
+ },
+ {
+  "id": 193,
+  "name": "Biography",
+  "category": "book",
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "value": 3.66,
+  "purchased": "2017-08-27",
+  "quantity": 1
+ },
+ {
+  "id": 194,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Living room",
+  "value": 714.56,
+  "purchased": "2015-02-22",
+  "quantity": 2
+ },
+ {
+  "id": 195,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 202.33,
+  "quantity": 4
+ },
+ {
+  "id": 196,
+  "name": "Puzzle",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "purchased": "2016-10-11",
+  "quantity": 1
+ },
+ {
+  "id": 197,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Hallway",
+  "container": "Wardrobe",
+  "purchased": "2024-08-30",
+  "quantity": 6
+ },
+ {
+  "id": 198,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 969.35,
+  "purchased": "2021-03-27",
+  "quantity": 1
+ },
+ {
+  "id": 199,
+  "name": "Rice cooker",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 11.49,
+  "purchased": "2016-08-06",
+  "quantity": 1
+ },
+ {
+  "id": 200,
+  "name": "Hiking boots",
+  "category": [
+   "clothing",
+   "sports"
+  ],
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 161.7,
+  "purchased": "2012-10-04",
+  "quantity": 4
+ },
+ {
+  "id": 201,
+  "name": "Passport",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2021-06-21",
+  "quantity": 1
+ },
+ {
+  "id": 202,
+  "name": "Poster",
+  "category": "decoration",
+  "room": "Attic",
+  "container": "Box",
+  "value": 51.98,
+  "purchased": "2022-02-26",
+  "quantity": 1
+ },
+ {
+  "id": 203,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "purchased": "2013-10-23",
+  "quantity": 1
+ },
+ {
+  "id": 204,
+  "name": "Car manual",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2012-04-12",
+  "quantity": 1
+ },
+ {
+  "id": 205,
+  "name": "Field guide to birds",
+  "category": "book",
+  "room": "Living room",
+  "container": "Box",
+  "value": 19.05,
+  "purchased": "2019-02-05",
+  "quantity": 1
+ },
+ {
+  "id": 206,
+  "name": "Teddy bear",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 173.72,
+  "purchased": "2013-05-06",
+  "quantity": 2
+ },
+ {
+  "id": 207,
+  "name": "E-reader",
+  "category": [
+   "electronics",
+   "book"
+  ],
+  "room": "Study",
+  "container": "Box",
+  "value": 106.26,
+  "purchased": "2016-01-20",
+  "quantity": 1
+ },
+ {
+  "id": 208,
+  "name": "Charger",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Drawer",
+  "purchased": "2020-11-13",
+  "quantity": 2
+ },
+ {
+  "id": 209,
+  "name": "Kettle",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 23.36,
+  "purchased": "2016-11-12",
+  "quantity": 1
+ },
+ {
+  "id": 210,
+  "name": "Tape measure",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 6.66,
+  "purchased": "2014-09-29",
+  "quantity": 1
+ },
+ {
+  "id": 211,
+  "name": "Travel guide",
+  "category": "book",
+  "room": "Living room",
+  "value": 19.79,
+  "purchased": "2023-11-14",
+  "quantity": 6
+ },
+ {
+  "id": 212,
+  "name": "Pliers",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 43.68,
+  "purchased": "2012-05-28",
+  "quantity": 1
+ },
+ {
+  "id": 213,
+  "name": "Cordless drill",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "purchased": "2013-05-03",
+  "quantity": 3
+ },
+ {
+  "id": 214,
+  "name": "Socket set",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "value": 118.22,
+  "purchased": "2019-11-03",
+  "quantity": 1
+ },
+ {
+  "id": 215,
+  "name": "Vaccination record",
+  "category": "document",
+  "room": "Study",
+  "container": "Drawer",
+  "quantity": 3
+ },
+ {
+  "id": 216,
+  "name": "Christmas lights",
+  "category": "decoration",
+  "room": "Attic",
+  "value": 5.8,
+  "purchased": "2024-07-16",
+  "quantity": 4
+ },
+ {
+  "id": 217,
+  "name": "Old phone",
+  "category": "electronics",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 147.51,
+  "purchased": "2017-10-12",
+  "quantity": 1
+ },
+ {
+  "id": 218,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Drawer",
+  "value": 598.17,
+  "quantity": 1
+ },
+ {
+  "id": 219,
+  "name": "Headphones",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Box",
+  "value": 41.49,
+  "purchased": "2022-04-08",
+  "quantity": 2
+ },
+ {
+  "id": 220,
+  "name": "Card game",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "value": 9.4,
+  "purchased": "2024-08-17",
+  "quantity": 2
+ },
+ {
+  "id": 221,
+  "name": "Climbing rope",
+  "category": "sports",
+  "room": "Attic",
+  "value": 47.35,
+  "purchased": "2015-05-10",
+  "quantity": 2
+ },
+ {
+  "id": 222,
+  "name": "Tennis racket",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Box",
+  "value": 217.38,
+  "purchased": "2023-03-16",
+  "quantity": 2
+ },
+ {
+  "id": 223,
+  "name": "Cookbook",
+  "category": [
+   "book",
+   "kitchen"
+  ],
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 50.66,
+  "purchased": "2017-11-07",
+  "quantity": 3
+ },
+ {
+  "id": 224,
+  "name": "Rental contract",
+  "category": "document",
+  "room": "Study",
+  "container": "Folder",
+  "purchased": "2016-06-14",
+  "quantity": 1
+ },
+ {
+  "id": 225,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Bedroom",
+  "value": 16.78,
+  "quantity": 1
+ },
+ {
+  "id": 226,
+  "name": "Travel guide",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 53.06,
+  "purchased": "2017-06-08",
+  "quantity": 1
+ },
+ {
+  "id": 227,
+  "name": "Vaccination record",
+  "category": "document",
+  "container": "Folder",
+  "purchased": "2021-03-24",
+  "quantity": 4
+ },
+ {
+  "id": 228,
+  "name": "Board game",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "value": 51.25,
+  "purchased": "2015-03-22",
+  "quantity": 6
+ },
+ {
+  "id": 229,
+  "name": "Bicycle helmet",
+  "category": "sports",
+  "room": "Basement",
+  "value": 23.99,
+  "quantity": 1
+ },
+ {
+  "id": 230,
+  "name": "Cast iron pan",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 16.14,
+  "purchased": "2023-01-12",
+  "quantity": 1
+ },
+ {
+  "id": 231,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Living room",
+  "container": "Box",
+  "purchased": "2023-01-10",
+  "quantity": 2
+ },
+ {
+  "id": 232,
+  "name": "Vase",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 5.53,
+  "purchased": "2019-11-18",
+  "quantity": 2
+ },
+ {
+  "id": 233,
+  "name": "Hiking boots",
+  "category": [
+   "clothing",
+   "sports"
+  ],
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 339.81,
+  "purchased": "2014-04-13",
+  "quantity": 1
+ },
+ {
+  "id": 234,
+  "name": "Knife set",
+  "category": "kitchen",
+  "container": "Cupboard",
+  "value": 46.97,
+  "purchased": "2013-01-08",
+  "quantity": 1
+ },
+ {
+  "id": 235,
+  "name": "Portable speaker",
+  "category": "electronics",
+  "room": "Study",
+  "value": 146.89,
+  "purchased": "2016-03-29",
+  "quantity": 6
+ },
+ {
+  "id": 236,
+  "name": "Comic",
+  "category": [
+   "book",
+   "toy"
+  ],
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 44.0,
+  "purchased": "2013-04-07",
+  "quantity": 6
+ },
+ {
+  "id": 237,
+  "name": "Building blocks",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "value": 36.44,
+  "purchased": "2018-01-10",
+  "quantity": 4
+ },
+ {
+  "id": 238,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 14.52,
+  "purchased": "2024-02-19",
+  "quantity": 2
+ },
+ {
+  "id": 239,
+  "name": "Socket set",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Toolbox",
+  "purchased": "2012-08-16",
+  "quantity": 2
+ },
+ {
+  "id": 240,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Shelf",
+  "quantity": 3
+ },
+ {
+  "id": 241,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Living room",
+  "value": 1397.98,
+  "purchased": "2013-06-09",
+  "quantity": 1
+ },
+ {
+  "id": 242,
+  "name": "Kettle",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "purchased": "2024-09-14",
+  "quantity": 2
+ },
+ {
+  "id": 243,
+  "name": "Climbing rope",
+  "category": "sports",
+  "room": "Attic",
+  "purchased": "2020-01-01",
+  "quantity": 2
+ },
+ {
+  "id": 244,
+  "name": "Warranty card",
+  "category": [
+   "document",
+   "electronics"
+  ],
+  "room": "Bedroom",
+  "container": "Folder",
+  "purchased": "2014-03-25",
+  "quantity": 6
+ },
+ {
+  "id": 245,
+  "name": "Stud finder",
+  "category": "tool",
+  "room": "Garage",
+  "value": 80.25,
+  "purchased": "2015-08-15",
+  "quantity": 4
+ },
+ {
+  "id": 246,
+  "name": "Building blocks",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Box",
+  "value": 18.48,
+  "quantity": 1
+ },
+ {
+  "id": 247,
+  "name": "Christmas lights",
+  "category": [
+   "decoration",
+   "electronics"
+  ],
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 8.68,
+  "purchased": "2018-10-18",
+  "quantity": 1
+ },
+ {
+  "id": 248,
+  "name": "Wool sweater",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 62.82,
+  "purchased": "2012-02-24",
+  "quantity": 1
+ },
+ {
+  "id": 249,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 92.72,
+  "purchased": "2017-06-07",
+  "quantity": 2
+ },
+ {
+  "id": 250,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Living room",
+  "container": "Box",
+  "value": 9.05,
+  "purchased": "2016-07-28",
+  "quantity": 1
+ },
+ {
+  "id": 251,
+  "name": "Toaster",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 15.18,
+  "purchased": "2013-01-30",
+  "quantity": 6
+ },
+ {
+  "id": 252,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Attic",
+  "container": "Box",
+  "value": 180.04,
+  "purchased": "2020-06-08",
+  "quantity": 1
+ },
+ {
+  "id": 253,
+  "name": "Socket set",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 153.39,
+  "purchased": "2018-06-16",
+  "quantity": 2
+ },
+ {
+  "id": 254,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Box",
+  "value": 1382.79,
+  "purchased": "2024-09-17",
+  "quantity": 6
+ },
+ {
+  "id": 255,
+  "name": "Tennis racket",
+  "category": "sports",
+  "room": "Garage",
+  "value": 31.28,
+  "quantity": 1
+ },
+ {
+  "id": 256,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 24.69,
+  "purchased": "2022-10-03",
+  "quantity": 1
+ },
+ {
+  "id": 257,
+  "name": "Gloves",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 21.86,
+  "purchased": "2013-07-18",
+  "quantity": 1
+ },
+ {
+  "id": 258,
+  "name": "Baking tray",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "value": 42.52,
+  "purchased": "2012-05-01",
+  "quantity": 6
+ },
+ {
+  "id": 259,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Drawer",
+  "value": 64.82,
+  "purchased": "2022-03-29",
+  "quantity": 2
+ },
+ {
+  "id": 260,
+  "name": "Hiking boots",
+  "category": [
+   "clothing",
+   "sports"
+  ],
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 105.53,
+  "quantity": 3
+ },
+ {
+  "id": 261,
+  "name": "Screwdriver set",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Drawer",
+  "value": 192.56,
+  "purchased": "2013-09-27",
+  "quantity": 2
+ },
+ {
+  "id": 262,
+  "name": "Toaster",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 33.07,
+  "quantity": 1
+ },
+ {
+  "id": 263,
+  "name": "Biography",
+  "category": "book",
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "value": 15.34,
+  "quantity": 1
+ },
+ {
+  "id": 264,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 203.75,
+  "quantity": 2
+ },
+ {
+  "id": 265,
+  "name": "Kite",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 41.21,
+  "quantity": 1
+ },
+ {
+  "id": 266,
+  "name": "Puzzle",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 40.16,
+  "purchased": "2014-07-24",
+  "quantity": 1
+ },
+ {
+  "id": 267,
+  "name": "Kite",
+  "category": "toy",
+  "room": "Living room",
+  "container": "Box",
+  "value": 76.57,
+  "purchased": "2015-04-18",
+  "quantity": 4
+ },
+ {
+  "id": 268,
+  "name": "Board game",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 101.65,
+  "purchased": "2019-12-24",
+  "quantity": 1
+ },
+ {
+  "id": 269,
+  "name": "Poster",
+  "category": "decoration",
+  "room": "Attic",
+  "value": 25.83,
+  "purchased": "2012-02-18",
+  "quantity": 1
+ },
+ {
+  "id": 270,
+  "name": "Field guide to birds",
+  "category": [
+   "book",
+   "sports"
+  ],
+  "room": "Living room",
+  "value": 8.09,
+  "purchased": "2019-08-03",
+  "quantity": 1
+ },
+ {
+  "id": 271,
+  "name": "Clamp",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Drawer",
+  "value": 17.9,
+  "purchased": "2014-12-09",
+  "quantity": 4
+ },
+ {
+  "id": 272,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 116.04,
+  "purchased": "2020-06-05",
+  "quantity": 3
+ },
+ {
+  "id": 273,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 6.38,
+  "purchased": "2023-10-21",
+  "quantity": 1
+ },
+ {
+  "id": 274,
+  "name": "Atlas",
+  "category": "book",
+  "container": "Bookshelf",
+  "value": 11.88,
+  "purchased": "2021-12-31",
+  "quantity": 4
+ },
+ {
+  "id": 275,
+  "name": "Passport",
+  "category": "document",
+  "room": "Bedroom",
+  "container": "Folder",
+  "purchased": "2014-03-31",
+  "quantity": 2
+ },
+ {
+  "id": 276,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 8.96,
+  "purchased": "2014-03-16",
+  "quantity": 1
+ },
+ {
+  "id": 277,
+  "name": "Dictionary",
+  "category": "book",
+  "room": "Living room",
+  "container": "Box",
+  "value": 48.67,
+  "purchased": "2015-12-27",
+  "quantity": 1
+ },
+ {
+  "id": 278,
+  "name": "Football",
+  "category": "sports",
+  "room": "Basement",
+  "container": "Shelf",
+  "value": 301.26,
+  "purchased": "2012-04-04",
+  "quantity": 4
+ },
+ {
+  "id": 279,
+  "name": "Game console",
+  "category": [
+   "electronics",
+   "toy"
+  ],
+  "room": "Study",
+  "container": "Drawer",
+  "value": 45.81,
+  "purchased": "2023-05-12",
+  "quantity": 1
+ },
+ {
+  "id": 280,
+  "name": "Pliers",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Shelf",
+  "value": 11.12,
+  "quantity": 1
+ },
+ {
+  "id": 281,
+  "name": "Cast iron pan",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 212.01,
+  "purchased": "2015-08-05",
+  "quantity": 1
+ },
+ {
+  "id": 282,
+  "name": "Pliers",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 9.65,
+  "purchased": "2013-04-27",
+  "quantity": 3
+ },
+ {
+  "id": 283,
+  "name": "Knife set",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 34.53,
+  "purchased": "2018-03-28",
+  "quantity": 1
+ },
+ {
+  "id": 284,
+  "name": "Rice cooker",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 44.28,
+  "purchased": "2012-02-22",
+  "quantity": 1
+ },
+ {
+  "id": 285,
+  "name": "Cookbook",
+  "category": [
+   "book",
+   "kitchen"
+  ],
+  "room": "Living room",
+  "container": "Box",
+  "value": 54.82,
+  "purchased": "2016-05-07",
+  "quantity": 6
+ },
+ {
+  "id": 286,
+  "name": "Cordless drill",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Drawer",
+  "value": 9.59,
+  "purchased": "2018-03-26",
+  "quantity": 2
+ },
+ {
+  "id": 287,
+  "name": "Easter decoration",
+  "category": "decoration",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 86.89,
+  "purchased": "2023-09-06",
+  "quantity": 1
+ },
+ {
+  "id": 288,
+  "name": "Cast iron pan",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 8.37,
+  "purchased": "2016-06-03",
+  "quantity": 2
+ },
+ {
+  "id": 289,
+  "name": "Cast iron pan",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "value": 19.55,
+  "purchased": "2012-10-04",
+  "quantity": 1
+ },
+ {
+  "id": 290,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 8.73,
+  "purchased": "2021-09-12",
+  "quantity": 3
+ },
+ {
+  "id": 291,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 14.96,
+  "purchased": "2020-12-24",
+  "quantity": 2
+ },
+ {
+  "id": 292,
+  "name": "Sleeping bag",
+  "category": "sports",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 67.13,
+  "purchased": "2019-09-13",
+  "quantity": 2
+ },
+ {
+  "id": 293,
+  "name": "Socket set",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Drawer",
+  "value": 36.5,
+  "purchased": "2023-05-22",
+  "quantity": 1
+ },
+ {
+  "id": 294,
+  "name": "Game console",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Drawer",
+  "value": 940.92,
+  "purchased": "2012-05-06",
+  "quantity": 1
+ },
+ {
+  "id": 295,
+  "name": "Headphones",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 1192.99,
+  "purchased": "2020-04-09",
+  "quantity": 1
+ },
+ {
+  "id": 296,
+  "name": "Sleeping bag",
+  "category": "sports",
+  "room": "Attic",
+  "value": 37.37,
+  "purchased": "2016-07-16",
+  "quantity": 3
+ },
+ {
+  "id": 297,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Living room",
+  "container": "Box",
+  "value": 276.48,
+  "purchased": "2023-03-26",
+  "quantity": 6
+ },
+ {
+  "id": 298,
+  "name": "Winter jacket",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 10.48,
+  "purchased": "2021-10-16",
+  "quantity": 1
+ },
+ {
+  "id": 299,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Study",
+  "purchased": "2013-05-22",
+  "quantity": 1
+ },
+ {
+  "id": 300,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Box",
+  "purchased": "2015-12-15",
+  "quantity": 6
+ },
+ {
+  "id": 301,
+  "name": "Spirit level",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Toolbox",
+  "value": 223.8,
+  "purchased": "2017-12-15",
+  "quantity": 2
+ },
+ {
+  "id": 302,
+  "name": "Picture frame",
+  "category": "decoration",
+  "room": "Living room",
+  "container": "Shelf",
+  "value": 5.58,
+  "purchased": "2023-06-20",
+  "quantity": 2
+ },
+ {
+  "id": 303,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Living room",
+  "container": "Bookshelf",
+  "value": 13.36,
+  "purchased": "2022-01-09",
+  "quantity": 1
+ },
+ {
+  "id": 304,
+  "name": "Saw",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Drawer",
+  "value": 158.08,
+  "purchased": "2016-12-03",
+  "quantity": 1
+ },
+ {
+  "id": 305,
+  "name": "Gloves",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Box",
+  "value": 39.88,
+  "quantity": 1
+ },
+ {
+  "id": 306,
+  "name": "Poster",
+  "category": "decoration",
+  "room": "Hallway",
+  "container": "Box",
+  "value": 40.54,
+  "purchased": "2023-10-29",
+  "quantity": 4
+ },
+ {
+  "id": 307,
+  "name": "Candle holder",
+  "category": "decoration",
+  "room": "Hallway",
+  "container": "Shelf",
+  "value": 5.14,
+  "purchased": "2018-05-31",
+  "quantity": 1
+ },
+ {
+  "id": 308,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Cupboard",
+  "value": 151.54,
+  "purchased": "2013-04-04",
+  "quantity": 3
+ },
+ {
+  "id": 309,
+  "name": "Wool sweater",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 117.49,
+  "purchased": "2017-02-15",
+  "quantity": 1
+ },
+ {
+  "id": 310,
+  "name": "Board game",
+  "category": "toy",
+  "room": "Bedroom",
+  "container": "Shelf",
+  "value": 95.88,
+  "purchased": "2024-06-06",
+  "quantity": 6
+ },
+ {
+  "id": 311,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Study",
+  "container": "Bookshelf",
+  "value": 4.56,
+  "purchased": "2014-01-13",
+  "quantity": 6
+ },
+ {
+  "id": 312,
+  "name": "Stud finder",
+  "category": "tool",
+  "room": "Basement",
+  "container": "Shelf",
+  "purchased": "2013-06-03",
+  "quantity": 1
+ },
+ {
+  "id": 313,
+  "name": "Kite",
+  "category": "toy",
+  "room": "Attic",
+  "container": "Box",
+  "value": 18.06,
+  "purchased": "2013-11-27",
+  "quantity": 1
+ },
+ {
+  "id": 314,
+  "name": "Novel",
+  "category": "book",
+  "room": "Bedroom",
+  "value": 10.41,
+  "purchased": "2016-02-17",
+  "quantity": 1
+ },
+ {
+  "id": 315,
+  "name": "Swimsuit",
+  "category": "clothing",
+  "room": "Attic",
+  "container": "Wardrobe",
+  "value": 149.55,
+  "purchased": "2016-05-26",
+  "quantity": 3
+ },
+ {
+  "id": 316,
+  "name": "Picture frame",
+  "category": "decoration",
+  "room": "Attic",
+  "value": 63.51,
+  "purchased": "2024-08-22",
+  "quantity": 4
+ },
+ {
+  "id": 317,
+  "name": "Game console",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 75.96,
+  "purchased": "2020-06-25",
+  "quantity": 3
+ },
+ {
+  "id": 318,
+  "name": "Tent",
+  "category": "sports",
+  "room": "Attic",
+  "container": "Shelf",
+  "value": 270.57,
+  "purchased": "2019-03-11",
+  "quantity": 2
+ },
+ {
+  "id": 319,
+  "name": "Router",
+  "category": "electronics",
+  "room": "Study",
+  "container": "Shelf",
+  "value": 70.73,
+  "purchased": "2014-10-13",
+  "quantity": 1
+ },
+ {
+  "id": 320,
+  "name": "Tennis racket",
+  "category": "sports",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 54.55,
+  "quantity": 4
+ },
+ {
+  "id": 321,
+  "name": "Screwdriver set",
+  "category": "tool",
+  "room": "Garage",
+  "container": "Shelf",
+  "value": 41.46,
+  "purchased": "2024-07-25",
+  "quantity": 2
+ },
+ {
+  "id": 322,
+  "name": "Salad spinner",
+  "category": "kitchen",
+  "room": "Kitchen",
+  "container": "Drawer",
+  "value": 88.77,
+  "purchased": "2023-12-23",
+  "quantity": 1
+ },
+ {
+  "id": 323,
+  "name": "Poetry collection",
+  "category": "book",
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "value": 42.42,
+  "purchased": "2020-12-21",
+  "quantity": 1
+ },
+ {
+  "id": 324,
+  "name": "Comic",
+  "category": [
+   "book",
+   "toy"
+  ],
+  "room": "Bedroom",
+  "container": "Bookshelf",
+  "value": 9.69,
+  "quantity": 1
+ },
+ {
+  "id": 325,
+  "name": "Scarf",
+  "category": "clothing",
+  "room": "Bedroom",
+  "container": "Wardrobe",
+  "value": 364.76,
+  "purchased": "2014-08-24",
+  "quantity": 1
+ }
+]

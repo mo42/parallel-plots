@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parallel-plots: minimal example</title>
+  <link rel="stylesheet" href="../parallel-plots.css">
+  <link rel="stylesheet" href="example.css">
+</head>
+<body>
+  <main>
+    <h1>Minimal example</h1>
+    <p class="hint">
+      Inline data, no options: the dimensions are inferred from the fields.
+      This page also works when opened as a file.
+      Back to the <a href="index.html">household inventory</a>, <a href="nobel.html">Nobel laureates</a>, <a href="movielens.html">MovieLens</a>.
+    </p>
+    <div class="card"><div id="plots"></div></div>
+  </main>
+
+  <script src="../vendor/d3.min.js"></script>
+  <script src="../parallel-plots.js"></script>
+  <script src="../parallel-plots-world.js"></script>
+  <script>
+    // Plants on a balcony. `light` and `season` are categorical, `height`
+    // is a number, `planted` a date. `uses` holds sets of values, so a plant
+    // can be in several segments; `harvest` holds sets of months, so a
+    // plant's lines split and go through each of its months. `name` is
+    // unique per item and therefore not used as a dimension (it labels the
+    // lines instead).
+    const plants = [
+      { name: 'Basil', light: 'sun', season: 'summer', uses: ['kitchen'], height: 40, planted: '2025-05-02', harvest: [6, 7, 8], origin: [{ lat: 20, lon: 78 }, { lat: 12, lon: 104 }] },
+      { name: 'Mint', light: 'shade', season: 'summer', uses: ['kitchen', 'tea'], height: 50, planted: '2024-04-20', harvest: [5, 6, 7, 8, 9], origin: { lat: 45, lon: 10 } },
+      { name: 'Lavender', light: 'sun', season: 'summer', uses: ['tea', 'scent'], height: 60, planted: '2023-04-11', harvest: [7], origin: { lat: 43, lon: 4 } },
+      { name: 'Rosemary', light: 'sun', season: 'all year', uses: ['kitchen'], height: 90, planted: '2022-03-30', harvest: [3, 9], origin: { lat: 38, lon: 15 } },
+      { name: 'Thyme', light: 'sun', season: 'all year', uses: ['kitchen', 'tea'], height: 25, planted: '2024-03-15', harvest: [6, 9], origin: { lat: 40, lon: 22 } },
+      { name: 'Fern', light: 'shade', season: 'all year', uses: [], height: 70, planted: '2021-09-01', harvest: [], origin: [{ lat: 50, lon: 10 }, { lat: 45, lon: -75 }] },
+      { name: 'Tomato', light: 'sun', season: 'summer', uses: ['kitchen'], height: 150, planted: '2025-05-15', harvest: [8, 9], origin: { lat: -10, lon: -76 } },
+      { name: 'Chives', light: 'half shade', season: 'spring', uses: ['kitchen'], height: 30, planted: '2023-03-20', harvest: [4, 5], origin: [{ lat: 50, lon: 20 }, { lat: 45, lon: -100 }] },
+      { name: 'Chamomile', light: 'sun', season: 'spring', uses: ['tea'], height: 45, planted: '2025-04-01', harvest: [6], origin: { lat: 48, lon: 15 } },
+      { name: 'Hosta', light: 'shade', season: 'summer', uses: [], height: 55, harvest: [], origin: [{ lat: 36, lon: 138 }, { lat: 40, lon: 127 }] },
+      { name: 'Strawberry', light: 'half shade', season: 'spring', uses: ['kitchen'], height: 20, planted: '2024-04-28', harvest: [6, 7], origin: [{ lat: 45, lon: -95 }, { lat: -37, lon: -72 }] },
+      { name: 'Jasmine', light: 'half shade', season: 'summer', uses: ['scent', 'tea'], height: 180, planted: '2020-05-10', harvest: [], origin: { lat: 30, lon: 90 } },
+    ]
+
+    createParallelPlots(document.getElementById('plots'), plants, { noun: ['plant', 'plants'] })
+  </script>
+</body>
+</html>

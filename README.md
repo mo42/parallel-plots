@@ -1,0 +1,172 @@
+# parallel-plots
+
+Parallel sets and parallel coordinates in one view: categories, sets,
+numbers, dates and maps, as a dependency-free d3 library.
+
+## Why
+
+Real tables mix column types: categories, tags (several per row), numbers,
+dates and locations. Most tools show them one or two columns at a time, so
+relationships across columns stay hidden. Parallel coordinates handle
+numbers, parallel sets handle categories, and neither handles rows with
+several values in one column.
+
+parallel-plots shows every column at once as a stack of linked bands. Click,
+brush or draw a box in any band, and the selection lights up in all the
+others. You see where the selected rows are, what they are worth and when
+they happened. It is meant for a first look at a new dataset, and for
+explaining one.
+
+<table>
+  <tr>
+    <td><img src="images/household.png" alt="Household inventory: categories, rooms and containers as ribbons, values and purchase dates as lines"></td>
+    <td><img src="images/nobel.png" alt="Nobel laureates: the 69 women, by category, award year and age"></td>
+  </tr>
+  <tr>
+    <td>A household inventory (325 items): categories are sets; ribbons between categories, lines to numbers and dates.</td>
+    <td>The 69 women among 1,028 Nobel laureates, by category, award year and age.</td>
+  </tr>
+  <tr>
+    <td><img src="images/movielens.png" alt="MovieLens: horror films by mean rating, release year and the stars they received"></td>
+    <td><img src="images/maps.png" alt="Physics laureates: birthplaces and affiliations on two equal-area maps"></td>
+  </tr>
+  <tr>
+    <td>9,742 MovieLens films with horror selected. At this size, ribbons replace lines.</td>
+    <td>Physics laureates: where they were born and where they worked, on Equal Earth maps.</td>
+  </tr>
+</table>
+
+## What it does
+
+- **One band per column.** Categories become segments; numbers and dates
+  become histograms, or plain axes while values are few and distinct;
+  locations become a world map that scrolls around the earth.
+- **Sets everywhere.** A row can be a *book* and a *toy*, have the ratings
+  `[3, 4.5]`, or two affiliations. It counts in each, and its lines split.
+- **Filtering.** Click segments or ribbons, brush histograms, draw boxes on
+  maps. Filters on different columns combine with AND.
+- **Readable at any size.** Lines for a few hundred rows; bundles and
+  ribbons for thousands. The `adaptive` design picks per pair of bands.
+- **Fewer crossings.** Categories are ordered to minimise crossings. Next to
+  a number or map band, the order is exact, so categories run from low to
+  high values.
+- **No setup.** Column types are inferred, and it works with any array of
+  plain objects. One script, one stylesheet, d3 v7, no build step.
+
+## Quick start
+
+```html
+<link rel="stylesheet" href="parallel-plots.css">
+<div id="plots"></div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="parallel-plots.js"></script>
+<script src="parallel-plots-world.js"></script> <!-- optional: land on maps -->
+<script>
+  const items = [
+    { name: 'Hammer', category: 'tool', room: 'Garage', value: 12, purchased: '2019-04-02' },
+    { name: 'Atlas', category: ['book', 'travel'], room: 'Study', value: 30 },
+    // …
+  ]
+  const view = createParallelPlots(document.getElementById('plots'), items, {
+    onChange: selected => console.log(`${selected.length} selected`),
+  })
+</script>
+```
+
+From pandas, export the rows as records and paste or load them as `items`:
+
+```python
+df.to_json('items.json', orient='records', date_format='iso')
+```
+
+To try it, open [`examples/nobel.html`](examples/nobel.html),
+[`movielens.html`](examples/movielens.html) or
+[`minimal.html`](examples/minimal.html) directly in a browser. The others
+load their data with `fetch`, so serve the folder first:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1   # then open http://127.0.0.1:8000/examples/
+```
+
+## API
+
+### `createParallelPlots(container, items, options)`
+
+Renders into `container` and returns a view. Without `dimensions`, types are
+inferred: numbers, ISO dates, `{ lat, lon }` locations, and strings or arrays
+of strings as categories. Ids and nearly unique fields (names) are skipped.
+
+| Option | Default | |
+| --- | --- | --- |
+| `dimensions` | inferred | Column definitions, see below. |
+| `active` | all | Keys of the bands shown at first, top to bottom. |
+| `colorBy` | first category | Key of the column that colours the rows, or `null`. |
+| `design` | `'hybrid'` | `'hybrid'`, `'lines'`, `'ribbons'`, `'bundled'` or `'adaptive'`. |
+| `designSelector` | `false` | Show a menu to switch designs. |
+| `maxCategories` | `10` | Rarer categories are merged into *Other*. |
+| `segmentOrder` | `'crossings'` | Or `'size'` (most frequent first). |
+| `projection` | `'equirectangular'` | Or `'equalEarth'` (equal-area) for maps. |
+| `id`, `describe` | index, `name` | `(item, i) =>` a stable id, and a tooltip heading. |
+| `noun` | `['item', 'items']` | Used in texts (“Showing 12 of 30 plants”). |
+| `state` | none | A saved state from `getState()`. |
+| `onChange` | none | `(selected, { filtered, hasFilters }) => {}`, after every change. |
+
+Dimension definitions:
+
+```js
+{ key: 'value', label: 'Value (€)', type: 'number', scale: 'symlog' }
+```
+
+- `type`: `'categorical'`, `'number'`, `'date'` or `'geo'`.
+- `value`: `item => value`, to compute a column.
+- `separator`: split strings, so `'book, toy'` is two categories.
+- `scale`: `'linear'` or `'symlog'` (numbers).
+- `display`: `'histogram'` or `'axis'` (numbers and dates).
+- `projection`: `'equirectangular'` or `'equalEarth'` (maps).
+
+`ParallelPlots.inferDimensions(items)` returns the inferred definitions, to adjust
+before passing them in.
+
+Values can be arrays (sets). Locations are `{ lat, lon }`, GeoJSON points,
+or `[lon, lat]`. `null`, `''` and `[]` count as missing and go to an *n/a*
+box.
+
+### View methods
+
+| Method | |
+| --- | --- |
+| `selected()`, `filtered()` | Rows passing all filters, or only the view's own. |
+| `setItems(items)` | Replace the data, keeping bands and filters where possible. |
+| `setActive(keys)`, `setColorBy(key)`, `setDesign(d)` | Change the view. |
+| `setSegmentOrder(o)`, `setProjection(key, p)` | Change orders and maps. |
+| `getState()`, `setState(s)` | Bands, colours, filters and maps as JSON. |
+| `clearFilters()`, `hasFilters()` | |
+| `setContext(predicate)` | Show filters from outside the view (a search box, other charts) as context. |
+| `metrics()` | Marks, crossings and render time of the last render. |
+| `destroy()` | Remove the view. |
+
+Colours are CSS custom properties on `.parallel-plots`
+(`--parallel-plots-accent`, `--parallel-plots-band`, `--parallel-plots-land`, …); see
+`parallel-plots.css`.
+
+## Development
+
+Edit `parallel-plots.js` and `parallel-plots.css`, then reload an example. Browser tests:
+
+```sh
+pip install playwright && playwright install chromium
+python3 test/check.py
+```
+
+## Data sources
+
+The land outlines in `parallel-plots-world.js` are from
+[Natural Earth](https://www.naturalearthdata.com). The Nobel data is from the
+[Nobel Prize API](https://www.nobelprize.org/about/developer-zone-2/). The
+films in `examples/data/movielens.js` are from
+[MovieLens](https://grouplens.org/datasets/movielens/) ml-latest-small
+(GroupLens Research), for research use only; publications must cite F. M.
+Harper and J. A. Konstan, *The MovieLens Datasets: History and Context*, ACM
+TiiS 5(4), 2015 (see
+[`examples/data/MOVIELENS-LICENSE.txt`](examples/data/MOVIELENS-LICENSE.txt)).

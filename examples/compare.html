@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parallel-plots: comparing designs</title>
+  <link rel="stylesheet" href="../parallel-plots.css">
+  <link rel="stylesheet" href="example.css">
+  <style>
+    main { max-width: 1500px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: center; margin: 0 0 1rem; font-size: 0.9rem; }
+    .controls label { display: inline-flex; gap: 0.4rem; align-items: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 640px), 1fr)); gap: 1rem; }
+    .grid .card + .card { margin-top: 0; }
+    .card h2 { margin: 0; font-size: 1rem; }
+    .card .about { margin: 0.15rem 0 0.5rem; color: #6b7280; font-size: 0.85rem; }
+    .card .numbers { margin: 0.5rem 0 0; color: #6b7280; font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+    table { border-collapse: collapse; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+    th, td { padding: 0.3rem 0.8rem; text-align: right; border-bottom: 1px solid #e6e9ed; }
+    th:first-child, td:first-child { text-align: left; }
+    .table-wrap { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Comparing designs</h1>
+    <p class="hint">
+      The same items and the same filters in five ways of connecting the
+      bands. Filters, band order and colours are shared: change them in any
+      view. The data can be enlarged (jittered copies) to see how the designs
+      scale. Back to the <a href="index.html">household inventory</a>, <a href="nobel.html">Nobel laureates</a>, <a href="movielens.html">MovieLens</a>.
+    </p>
+    <div class="controls">
+      <label>Items
+        <select id="size">
+          <option value="1">325</option>
+          <option value="4">1,300</option>
+          <option value="10">3,250</option>
+          <option value="30">9,750</option>
+        </select>
+      </label>
+      <label>Bundling strength
+        <input id="bundling" type="range" min="0" max="1" step="0.05" value="0.85">
+        <output id="bundling-value">0.85</output>
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="card" style="margin-top: 1rem">
+      <h2>Metrics</h2>
+      <p class="about">
+        Marks: shapes drawn between bands. Crossings: pairs of marks between
+        the same two bands whose order differs at the two ends. Time: one
+        render, including layout and drawing.
+      </p>
+      <div class="table-wrap"><table id="metrics"></table></div>
+    </div>
+  </main>
+
+  <script src="../vendor/d3.min.js"></script>
+  <script src="../parallel-plots.js"></script>
+  <script>
+    const designs = [
+      ['hybrid', 'Ribbons and lines', 'Parallel sets between categorical bands, one line per item towards numbers and dates (the default).'],
+      ['lines', 'Lines only', 'One line per item everywhere, as in generalised parallel coordinate plots.'],
+      ['ribbons', 'Ribbons only', 'Numbers and dates aggregated by histogram bin, as in hammock plots and binned parallel sets.'],
+      ['bundled', 'Ribbons and bundled lines', 'As the default, with lines bundled between segments and ranges of the axes.'],
+      ['adaptive', 'Adaptive', 'Per pair of bands: lines, bundled lines or ribbons, depending on how many connections there are per pixel.'],
+    ]
+    const dimensions = [
+      { key: 'category', label: 'Category', type: 'categorical' },
+      { key: 'room', label: 'Room', type: 'categorical' },
+      { key: 'container', label: 'Container', type: 'categorical' },
+      { key: 'value', label: 'Value (€)', type: 'number', scale: 'symlog' },
+      { key: 'purchased', label: 'Purchased', type: 'date' },
+      { key: 'quantity', label: 'Quantity', type: 'number' },
+    ]
+    const active = ['category', 'room', 'value', 'container', 'purchased']
+
+    // Copies of the items with jittered numbers and dates (seeded, so the
+    // same size always gives the same data).
+    function enlarge (items, factor) {
+      const random = d3.randomLcg(0.7)
+      const normal = d3.randomNormal.source(random)(0, 1)
+      const out = items.slice()
+      for (let r = 1; r < factor; r++) {
+        for (const it of items) {
+          const copy = { ...it, id: it.id + r * 100000 }
+          if (typeof it.value === 'number') copy.value = Math.round(it.value * Math.exp(0.3 * normal()) * 100) / 100
+          if (it.purchased) {
+            const t = Date.parse(it.purchased) + Math.round(normal() * 120) * 864e5
+            copy.purchased = new Date(Math.min(t, Date.parse('2025-12-31'))).toISOString().slice(0, 10)
+          }
+          out.push(copy)
+        }
+      }
+      return out
+    }
+
+    const grid = document.getElementById('grid')
+    const views = []
+    let syncing = false
+
+    function sync (source) {
+      if (syncing) return
+      syncing = true
+      const shared = source.getState()
+      for (const v of views) {
+        if (v.view !== source) v.view.setState({ ...shared, design: v.design })
+      }
+      syncing = false
+      showMetrics()
+    }
+
+    // What each pair of bands draws, top to bottom, e.g. "ribbons, bundles, lines".
+    const modes = m => m.pairs.map(p => p.drawn).join(', ')
+
+    function showMetrics () {
+      const rows = views.map(v => [v, v.view.metrics()]).filter(([, m]) => m)
+      for (const [v, m] of rows) {
+        v.numbers.textContent = `${m.marks.toLocaleString()} marks (${m.ribbons.toLocaleString()} ribbons, ` +
+          `${m.lines.toLocaleString()} lines${m.bundles ? `, ${m.bundles} bundles` : ''}) · ` +
+          `${m.crossings.toLocaleString()} crossings · ${m.ms.toFixed(0)} ms` +
+          (v.design === 'adaptive' ? ` · ${modes(m)}` : '')
+      }
+      d3.select('#metrics').selectAll('*').remove()
+      const table = d3.select('#metrics')
+      table.append('tr').selectAll('th')
+        .data(['Design', 'Items', 'Marks', 'Ribbons', 'Lines', 'Bundles', 'Crossings', 'Time (ms)', 'Pairs of bands'])
+        .join('th').text(d => d)
+      table.selectAll('tr.row').data(rows).join('tr').attr('class', 'row').selectAll('td')
+        .data(([v, m]) => [v.title, m.items, m.marks, m.ribbons, m.lines, m.bundles, m.crossings, Math.round(m.ms), modes(m)])
+        .join('td').text(d => (typeof d === 'number' ? d.toLocaleString() : d))
+    }
+
+    function build (items) {
+      const saved = views.length ? views[0].view.getState() : { active }
+      views.forEach(v => v.view.destroy())
+      views.length = 0
+      grid.replaceChildren()
+      for (const [design, title, about] of designs) {
+        const card = document.createElement('div')
+        card.className = 'card'
+        const h = document.createElement('h2')
+        h.textContent = title
+        const p = document.createElement('p')
+        p.className = 'about'
+        p.textContent = about
+        const el = document.createElement('div')
+        const numbers = document.createElement('p')
+        numbers.className = 'numbers'
+        card.append(h, p, el, numbers)
+        grid.appendChild(card)
+        const entry = { design, title, numbers }
+        entry.view = createParallelPlots(el, items, {
+          dimensions,
+          id: item => item.id,
+          describe: item => item.name,
+          design,
+          bundling: +document.getElementById('bundling').value,
+          state: { ...saved, design },
+          onChange: () => entry.view && sync(entry.view),
+        })
+        views.push(entry)
+      }
+      showMetrics()
+    }
+
+    fetch('data/household.json')
+      .then(r => {
+        if (!r.ok) throw new Error(`${r.status} ${r.statusText}`)
+        return r.json()
+      })
+      .then(base => {
+        const size = document.getElementById('size')
+        const bundling = document.getElementById('bundling')
+        const load = () => build(enlarge(base, +size.value))
+        size.addEventListener('change', load)
+        bundling.addEventListener('input', () => { document.getElementById('bundling-value').value = bundling.value })
+        bundling.addEventListener('change', load)
+        load()
+        window.views = views
+      })
+      .catch(err => {
+        const p = document.createElement('p')
+        p.className = 'error'
+        p.textContent = `Could not load the data: ${err.message}. ` +
+          'Serve the repository over HTTP (see README.md); file:// URLs cannot fetch JSON.'
+        grid.appendChild(p)
+      })
+  </script>
+</body>
+</html>

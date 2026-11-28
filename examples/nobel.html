@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parallel-plots: Nobel laureates</title>
+  <link rel="stylesheet" href="../parallel-plots.css">
+  <link rel="stylesheet" href="example.css">
+</head>
+<body>
+  <main>
+    <h1>Nobel laureates</h1>
+    <p class="hint">
+      All 1,028 laureates from 1901 to today, from the Nobel Prize API (CC0).
+      Laureates with several prizes are in several categories and years, and
+      laureates with several affiliations at several places on the map.
+      Drag a map's longitude strip, or scroll sideways over it, to move it
+      around the earth; drag on a map to select a region.
+      Other examples: <a href="movielens.html">MovieLens</a>, <a href="index.html">household inventory</a>,
+      <a href="minimal.html">minimal</a>, <a href="compare.html">comparing designs</a>.
+    </p>
+    <div class="card"><div id="plots"></div></div>
+    <div class="card" id="selection"></div>
+  </main>
+
+  <script src="../vendor/d3.min.js"></script>
+  <script src="../parallel-plots.js"></script>
+  <script src="../parallel-plots-world.js"></script>
+  <!-- The data as a script, not JSON, so this page also works as a file. -->
+  <script src="data/nobel.js"></script>
+  <script>
+    // The data comes from examples/prepare-nobel.py. Types are inferred
+    // from the values; the definitions only set labels and the order.
+    const dimensions = [
+      { key: 'category', label: 'Category' },
+      { key: 'laureate', label: 'Laureate' },
+      { key: 'share', label: 'Share of the prize' },
+      { key: 'awarded', label: 'Awarded' },
+      { key: 'age', label: 'Age at the award' },
+      { key: 'prize', label: 'Prize money (M SEK today)' },
+      { key: 'continent', label: 'Born in' },
+      { key: 'born', label: 'Birthplace' },
+      { key: 'affiliation', label: 'Affiliation' },
+    ]
+
+    const selection = document.getElementById('selection')
+
+    function showSelection (items) {
+      selection.replaceChildren()
+      const h = document.createElement('h2')
+      h.textContent = `Selected (${items.length})`
+      const ul = document.createElement('ul')
+      for (const item of items.slice(0, 120)) {
+        const li = document.createElement('li')
+        li.textContent = `${item.name} · ${item.category.join(', ')} ${item.awarded.join(', ')}`
+        ul.appendChild(li)
+      }
+      selection.append(h, ul)
+      if (items.length > 120) selection.append(`… and ${items.length - 120} more`)
+    }
+
+    const items = window.nobelLaureates
+    if (!items) {
+      const p = document.createElement('p')
+      p.className = 'error'
+      p.textContent = 'Could not load data/nobel.js; rebuild it with examples/prepare-nobel.py.'
+      document.getElementById('plots').appendChild(p)
+    } else {
+      const types = Object.fromEntries(ParallelPlots.inferDimensions(items).map(d => [d.key, d.type]))
+      window.plots = createParallelPlots(document.getElementById('plots'), items, {
+        dimensions: dimensions.map(d => ({ ...d, type: types[d.key] })),
+        active: ['category', 'laureate', 'awarded', 'age', 'born', 'affiliation'],
+        id: item => item.id,
+        describe: item => item.name,
+        noun: ['laureate', 'laureates'],
+        design: 'adaptive',
+        designSelector: true,
+        onChange: showSelection,
+      })
+    }
+  </script>
+</body>
+</html>

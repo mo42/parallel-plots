@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parallel-plots: MovieLens films</title>
+  <link rel="stylesheet" href="../parallel-plots.css">
+  <link rel="stylesheet" href="example.css">
+</head>
+<body>
+  <main>
+    <h1>MovieLens films</h1>
+    <p class="hint">
+      9,742 films rated by 610 users of MovieLens (1996–2018). Most films have
+      several genres, so each is in several segments, and the star values a
+      film received are a set of numbers. At this size, the adaptive design
+      draws ribbons. Data: MovieLens ml-latest-small, GroupLens Research,
+      University of Minnesota, for research use only
+      (<a href="data/MOVIELENS-LICENSE.txt">licence</a>); F. M. Harper and
+      J. A. Konstan, <em>The MovieLens Datasets: History and Context</em>,
+      ACM TiiS 5(4), 2015.
+      Other examples: <a href="nobel.html">Nobel laureates</a>,
+      <a href="index.html">household inventory</a>, <a href="minimal.html">minimal</a>,
+      <a href="compare.html">comparing designs</a>.
+    </p>
+    <div class="card"><div id="plots"></div></div>
+    <div class="card" id="selection"></div>
+  </main>
+
+  <script src="../vendor/d3.min.js"></script>
+  <script src="../parallel-plots.js"></script>
+  <!-- The data as a script, not JSON, so this page also works as a file. -->
+  <script src="data/movielens.js"></script>
+  <script>
+    // The data comes from examples/prepare-movielens.py.
+    const dimensions = [
+      { key: 'genres', label: 'Genres', type: 'categorical' },
+      { key: 'year', label: 'Released', type: 'number' },
+      { key: 'rating', label: 'Mean rating', type: 'number' },
+      { key: 'ratings', label: 'Number of ratings', type: 'number', scale: 'symlog' },
+      { key: 'stars', label: 'Stars given', type: 'number' },
+      // Computed: how many genres a film has.
+      { key: 'genreCount', label: 'Number of genres', type: 'number', value: film => film.genres ? film.genres.length : null },
+      { key: 'rated', label: 'First rated', type: 'date' },
+      { key: 'tags', label: 'Tags', type: 'categorical' },
+    ]
+
+    const selection = document.getElementById('selection')
+
+    function showSelection (films) {
+      selection.replaceChildren()
+      const h = document.createElement('h2')
+      h.textContent = `Selected (${films.length.toLocaleString()})`
+      const ul = document.createElement('ul')
+      for (const film of films.slice(0, 120)) {
+        const li = document.createElement('li')
+        li.textContent = `${film.title} (${film.year ?? '?'}) · ${(film.genres || []).join(', ')}`
+        ul.appendChild(li)
+      }
+      selection.append(h, ul)
+      if (films.length > 120) selection.append(`… and ${(films.length - 120).toLocaleString()} more`)
+    }
+
+    const films = window.movieLensFilms
+    if (!films) {
+      const p = document.createElement('p')
+      p.className = 'error'
+      p.textContent = 'Could not load data/movielens.js; rebuild it with examples/prepare-movielens.py.'
+      document.getElementById('plots').appendChild(p)
+    } else {
+      window.plots = createParallelPlots(document.getElementById('plots'), films, {
+        dimensions,
+        active: ['genres', 'year', 'rating', 'ratings', 'stars'],
+        id: film => film.id,
+        describe: film => `${film.title} (${film.year ?? '?'})`,
+        noun: ['film', 'films'],
+        design: 'adaptive',
+        designSelector: true,
+        onChange: showSelection,
+      })
+    }
+  </script>
+</body>
+</html>

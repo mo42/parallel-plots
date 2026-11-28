@@ -1,0 +1,24 @@
+{
+  "name": "parallel-plots",
+  "version": "0.1.0",
+  "description": "Parallel sets and parallel coordinates in one view: categories, sets, numbers, dates and maps, as a dependency-free d3 library.",
+  "main": "parallel-plots.js",
+  "style": "parallel-plots.css",
+  "files": [
+    "parallel-plots.js",
+    "parallel-plots.css",
+    "parallel-plots-world.js"
+  ],
+  "keywords": [
+    "d3",
+    "visualization",
+    "parallel-sets",
+    "parallel-coordinates",
+    "faceted-search",
+    "inventory"
+  ],
+  "author": "Moritz",
+  "peerDependencies": {
+    "d3": "^7.0.0"
+  }
+}
