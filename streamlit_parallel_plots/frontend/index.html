@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>parallel-plots</title>
+  <link rel="stylesheet" href="parallel-plots.css">
+  <style>
+    html, body { margin: 0; padding: 0; background: transparent; }
+    /* Keep the tooltip inside the frame's width. */
+    body { overflow-x: hidden; padding-bottom: 4px; }
+    #plots { min-height: 40px; }
+
+    /* Dark Streamlit theme: the library's palette is light, so override the
+       colours it exposes and the few it hardcodes. */
+    body.dark .parallel-plots {
+      --parallel-plots-muted: #9aa3ae;
+      --parallel-plots-band: #2b3038;
+      --parallel-plots-band-stroke: #424954;
+      --parallel-plots-sea: #1f242b;
+      --parallel-plots-land: #39404a;
+    }
+    body.dark { color-scheme: dark; }
+    body.dark .parallel-plots-chip:not(.active) { background: transparent; border-color: #424954; }
+    body.dark .parallel-plots-chip:not(.active):hover { background: #2b3038; }
+    /* Unselected rows: the library sets this light grey as an attribute. */
+    body.dark [fill="#d9dde2"] { fill: #4a515c; }
+    body.dark [stroke="#d9dde2"] { stroke: #4a515c; }
+    body.dark .parallel-plots-segment:hover .parallel-plots-segment-bg { fill: #39404a; }
+    body.dark .parallel-plots-segment-label { stroke: rgba(14, 17, 23, 0.75); }
+    body.dark .parallel-plots select { background: #262a31; border-color: #424954; }
+    body.dark .parallel-plots-tooltip { background: #262a31; color: #e6e9ed; border-color: #424954; }
+  </style>
+</head>
+<body>
+  <div id="plots"></div>
+  <script src="d3.min.js"></script>
+  <script src="parallel-plots.js"></script>
+  <script src="parallel-plots-world.js"></script>
+  <script src="bridge.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "streamlit-parallel-plots"
+version = "0.1.0"
+description = "Parallel sets and parallel coordinates in one view, as a Streamlit component for pandas DataFrames."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["streamlit>=1.30", "pandas>=1.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["streamlit_parallel_plots"]
+
+# The frontend loads the library files from its own folder.
+[tool.hatch.build.targets.wheel.force-include]
+"parallel-plots.js" = "streamlit_parallel_plots/frontend/parallel-plots.js"
+"parallel-plots.css" = "streamlit_parallel_plots/frontend/parallel-plots.css"
+"parallel-plots-world.js" = "streamlit_parallel_plots/frontend/parallel-plots-world.js"
+"vendor/d3.min.js" = "streamlit_parallel_plots/frontend/d3.min.js"

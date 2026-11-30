@@ -89,6 +89,29 @@ load their data with `fetch`, so serve the folder first:
 python3 -m http.server 8000 --bind 127.0.0.1   # then open http://127.0.0.1:8000/examples/
 ```
 
+### Streamlit
+
+`streamlit_parallel_plots` shows a pandas DataFrame and returns the rows the
+viewer selected:
+
+```python
+import streamlit as st
+from streamlit_parallel_plots import parallel_plots
+
+selected = parallel_plots(df, color_by='category', noun=('item', 'items'))
+st.dataframe(selected)
+```
+
+Install it with `pip install .` (or `pip install -e .` while developing), and
+try `streamlit run examples/streamlit_app.py`. Columns of lists are sets,
+dicts with `lat` and `lon` are locations, and datetime columns become dates.
+The keyword arguments mirror the options below in snake case (`dimensions`,
+`active`, `color_by`, `design`, `design_selector`, `max_categories`,
+`segment_order`, `projection`, `noun`); `describe` names the column for
+tooltip headings, and `use_theme=False` ignores the app's theme. The result
+is a slice of `df` with its original index, all rows while nothing is
+filtered. Filters survive reruns and changes to the data or options.
+
 ## API
 
 ### `createParallelPlots(container, items, options)`
