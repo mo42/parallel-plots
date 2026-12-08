@@ -8,18 +8,21 @@ Serves the repository on a free local port and checks, on the examples:
 
 - no JavaScript errors;
 - dimension inference (the minimal example);
-- continuity: in every band with ribbons on both sides, each colour covers
-  the same x ranges on the band's top and bottom edge (flows run straight
-  through a band);
-- alignment: every selected ribbon or line end lies inside a fill of its
-  colour (or the neutral fill), and the ribbons of a segment fill it exactly;
+- continuity: in every band with ribbons of the same kind (coloured or
+  grey) on both sides, each colour covers the same x ranges on the band's
+  top and bottom edge (flows run straight through a band);
+- alignment: every selected coloured ribbon or line end lies inside a fill
+  of its colour (or the neutral fill), and the ribbons of a segment fill it
+  exactly;
+- grey connections: only connections between categorical bands are
+  coloured; lines to numbers are grey, one per item and value;
 - no horizontal overflow at phone width;
 - saving and restoring the state;
 - the breakdown band below a selected "Other", nested and restored;
 - the API: setColorBy, setSegmentOrder, setActive, setContext, selected,
   filtered, clearFilters, and hiding the view;
 - the designs (hybrid, lines, ribbons, bundled, adaptive), their metrics,
-  and the colour split of multi-valued items;
+  and the colour split of multi-valued items between categorical bands;
 - histograms for whole numbers, plain axes for other numbers, and sets of
   numbers (lines split and go through every value);
 - maps: inferred locations, land, a point per location, lines ending at
@@ -57,7 +60,8 @@ CONTINUITY = """() => {
   for (const row of rows) {
     const top = ribs.filter(r => r.info.lower === row)
     const bot = ribs.filter(r => r.info.upper === row)
-    if (!top.length || !bot.length) continue
+    // A categorical band between coloured and grey ribbons changes colours.
+    if (!top.length || !bot.length || top[0].neutral !== bot[0].neutral) continue
     const cov = (list, f) => {
       const m = new Map()
       for (const r of list) {
@@ -107,7 +111,7 @@ ALIGNMENT = """() => {
           ? (side === 'upper' ? [m[0], m[14]] : [m[6], m[8]])
           : (side === 'upper' ? [m[0], m[0]] : [m[m.length - 2], m[m.length - 2]])
         const seg = sh.kind === 'ribbon' ? (side === 'upper' ? sh.info.segA : sh.info.segB) : undefined
-        return { iv, seg, sel: sh.selected, color: sh.color, kind: sh.kind }
+        return { iv, seg, sel: sh.selected, color: sh.color, kind: sh.kind, neutral: sh.neutral }
       })
       for (const b of boxes) {
         const inBox = ends.filter(e => e.iv[0] >= b.x0 - 0.01 && e.iv[1] <= b.x1 + 0.01)
@@ -117,6 +121,7 @@ ALIGNMENT = """() => {
         }
         for (const e of inBox.filter(e => e.sel)) {
           checked++
+          if (e.neutral) continue // grey: any part of the box
           const pal = palette.get(e.color)
           if (!b.fills.some(f => (f.neutral || f.c === pal) && e.iv[0] >= f.x0 - 0.01 && e.iv[1] <= f.x1 + 0.01)) bad++
         }
@@ -306,20 +311,33 @@ def main():
         expect(marks["bundled"]["bundles"] > 0 and marks["bundled"]["lines"] == marks["hybrid"]["lines"],
                f"bundled: same lines as hybrid, in bundles ({marks['bundled']})")
         expect(page.evaluate("plots.getState().design") == "bundled", "design is in the saved state")
-        page.evaluate("plots.setDesign('hybrid'); plots.setActive(['room', 'value', 'category']); plots.setColorBy('category')")
+        page.evaluate("plots.setDesign('lines'); plots.setActive(['room', 'category', 'value']); plots.setColorBy('category')")
         page.wait_for_timeout(700)
         split = page.evaluate("""(() => {
           const colours = new Map()
+          const toValue = []
           for (const e of document.querySelectorAll('path.parallel-plots-line')) {
             const s = e.__data__
+            if (s.info.upper.key === 'category') toValue.push([s, e])
             if (s.info.upper.key !== 'room') continue
             if (!colours.has(s.info.item)) colours.set(s.info.item, new Set())
             colours.get(s.info.item).add(s.color)
           }
-          const dim = [...document.querySelectorAll('g.parallel-plots-row')].map(e => e.__data__.dim).find(d => d.key === 'category')
-          return [[...colours.values()].filter(c => c.size > 1).length, dim.setsOf.filter(s => s.length > 1).length]
+          const rows = [...document.querySelectorAll('g.parallel-plots-row')].map(e => e.__data__)
+          const cat = rows.find(r => r.key === 'category').dim
+          const val = rows.find(r => r.key === 'value').dim
+          const expected = cat.setsOf.reduce((a, s, i) => a + s.length * Math.max(1, val.valuesOf[i].length), 0)
+          const grey = toValue.every(([s, e]) => s.neutral && e.classList.contains('neutral') &&
+            getComputedStyle(e).stroke === getComputedStyle(e.closest('.parallel-plots')).getPropertyValue('--parallel-plots-line').trim().replace(/^#(..)(..)(..)$/, (_, r, g, b) => `rgb(${parseInt(r, 16)}, ${parseInt(g, 16)}, ${parseInt(b, 16)})`))
+          return {
+            split: [[...colours.values()].filter(c => c.size > 1).length, cat.setsOf.filter(s => s.length > 1).length],
+            lines: [toValue.length, expected], grey,
+          }
         })()""")
-        expect(split[0] == split[1] > 0, f"multi-valued items are split between their colours ({split[0]} of {split[1]} items)")
+        expect(split["split"][0] == split["split"][1] > 0,
+               f"multi-valued items are split between their colours between categorical bands ({split['split']})")
+        expect(split["lines"][0] == split["lines"][1] and split["grey"],
+               f"lines to numbers: grey, one per item, category and value ({split})")
         check_geometry(page, "colour split")
         page.evaluate("plots.setDesign('ribbons'); plots.setActive(['room', 'value'])")
         page.wait_for_timeout(700)

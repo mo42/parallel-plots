@@ -19,11 +19,11 @@ explaining one.
 
 <table>
   <tr>
-    <td><img src="images/household.png" alt="Household inventory: categories, rooms and containers as ribbons, values and purchase dates as lines"></td>
+    <td><img src="images/household.png" alt="Household inventory: categories, rooms and containers as coloured ribbons, values and purchase dates connected by grey lines"></td>
     <td><img src="images/nobel.png" alt="Nobel laureates: the 69 women, by category, award year and age"></td>
   </tr>
   <tr>
-    <td>A household inventory (325 items): categories are sets; ribbons between categories, lines to numbers and dates.</td>
+    <td>A household inventory (325 items): categories are sets; coloured ribbons between categories, grey lines to numbers and dates.</td>
     <td>The 69 women among 1,028 Nobel laureates, by category, award year and age.</td>
   </tr>
   <tr>
@@ -31,7 +31,7 @@ explaining one.
     <td><img src="images/maps.png" alt="Physics laureates: birthplaces and affiliations on two equal-area maps"></td>
   </tr>
   <tr>
-    <td>9,742 MovieLens films with horror selected. At this size, ribbons replace lines.</td>
+    <td>9,742 MovieLens films with horror selected. At this size, grey ribbons replace lines.</td>
     <td>Physics laureates: where they were born and where they worked, on Equal Earth maps.</td>
   </tr>
 </table>
@@ -43,6 +43,11 @@ explaining one.
   locations become a world map that scrolls around the earth.
 - **Sets everywhere.** A row can be a *book* and a *toy*, have the ratings
   `[3, 4.5]`, or two affiliations. It counts in each, and its lines split.
+- **Colour where it helps.** Ribbons between categories are coloured, as in
+  parallel sets. Connections to numbers, dates and maps are grey, as in
+  parallel coordinates, so correlations and clusters show instead of a
+  tangle of colours. The bands keep the colours (stacked histograms, pies
+  on maps), and dense lines get lighter so overlaps read as density.
 - **Filtering.** Click segments or ribbons, brush histograms, draw boxes on
   maps. Filters on different columns combine with AND.
 - **Readable at any size.** Lines for a few hundred rows; bundles and
@@ -124,7 +129,7 @@ of strings as categories. Ids and nearly unique fields (names) are skipped.
 | --- | --- | --- |
 | `dimensions` | inferred | Column definitions, see below. |
 | `active` | all | Keys of the bands shown at first, top to bottom. |
-| `colorBy` | first category | Key of the column that colours the rows, or `null`. |
+| `colorBy` | first category | Key of the column that colours the rows (segments, histograms, map points and ribbons between categories), or `null`. |
 | `design` | `'hybrid'` | `'hybrid'`, `'lines'`, `'ribbons'`, `'bundled'` or `'adaptive'`. |
 | `designSelector` | `false` | Show a menu to switch designs. |
 | `maxCategories` | `10` | Rarer categories are merged into *Other*. |
@@ -170,8 +175,8 @@ box.
 | `destroy()` | Remove the view. |
 
 Colours are CSS custom properties on `.parallel-plots`
-(`--parallel-plots-accent`, `--parallel-plots-band`, `--parallel-plots-land`, …); see
-`parallel-plots.css`.
+(`--parallel-plots-accent`, `--parallel-plots-band`, `--parallel-plots-land`,
+`--parallel-plots-line` for the grey connections, …); see `parallel-plots.css`.
 
 ## Development
 
@@ -180,6 +185,7 @@ Edit `parallel-plots.js` and `parallel-plots.css`, then reload an example. Brows
 ```sh
 pip install playwright && playwright install chromium
 python3 test/check.py
+python3 images/screenshots.py   # regenerate the images above
 ```
 
 ## Data sources
