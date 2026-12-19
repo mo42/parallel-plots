@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -8,7 +8,33 @@ version = "0.1.0"
 description = "Parallel sets and parallel coordinates in one view, as a Streamlit component for pandas DataFrames."
 readme = "README.md"
 requires-python = ">=3.9"
+# MIT for this project; the wheel also bundles d3 (ISC).
+license = "MIT AND ISC"
+license-files = ["LICENSE", "vendor/d3-LICENSE"]
+authors = [{ name = "Moritz" }]
+keywords = ["streamlit", "visualization", "parallel-sets", "parallel-coordinates", "pandas", "d3"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
 dependencies = ["streamlit>=1.30", "pandas>=1.5"]
+
+[project.urls]
+Homepage = "https://github.com/mo42/parallel-plots"
+Issues = "https://github.com/mo42/parallel-plots/issues"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "streamlit_parallel_plots/",
+    "parallel-plots.js",
+    "parallel-plots.css",
+    "parallel-plots-world.js",
+    "vendor/",
+    "LICENSE",
+    "README.md",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["streamlit_parallel_plots"]

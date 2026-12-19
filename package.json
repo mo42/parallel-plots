@@ -18,6 +18,15 @@
     "inventory"
   ],
   "author": "Moritz",
+  "license": "MIT",
+  "homepage": "https://github.com/mo42/parallel-plots#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mo42/parallel-plots.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mo42/parallel-plots/issues"
+  },
   "peerDependencies": {
     "d3": "^7.0.0"
   }

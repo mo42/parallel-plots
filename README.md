@@ -1,5 +1,8 @@
 # parallel-plots
 
+[![test](https://github.com/mo42/parallel-plots/actions/workflows/test.yml/badge.svg)](https://github.com/mo42/parallel-plots/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Parallel sets and parallel coordinates in one view: categories, sets,
 numbers, dates and maps, as a dependency-free d3 library.
 
@@ -60,6 +63,10 @@ explaining one.
 
 ## Quick start
 
+Copy `parallel-plots.js` and `parallel-plots.css` (and optionally
+`parallel-plots-world.js`, the land for maps) into your page, next to d3 v7,
+or install from GitHub with `npm install github:mo42/parallel-plots`.
+
 ```html
 <link rel="stylesheet" href="parallel-plots.css">
 <div id="plots"></div>
@@ -107,8 +114,10 @@ selected = parallel_plots(df, color_by='category', noun=('item', 'items'))
 st.dataframe(selected)
 ```
 
-Install it with `pip install .` (or `pip install -e .` while developing), and
-try `streamlit run examples/streamlit_app.py`. Columns of lists are sets,
+Install it with
+`pip install git+https://github.com/mo42/parallel-plots.git` (or
+`pip install -e .` in a clone, while developing), and try
+`streamlit run examples/streamlit_app.py`. Columns of lists are sets,
 dicts with `lat` and `lon` are locations, and datetime columns become dates.
 The keyword arguments mirror the options below in snake case (`dimensions`,
 `active`, `color_by`, `design`, `design_selector`, `max_categories`,
@@ -188,14 +197,26 @@ python3 test/check.py
 python3 images/screenshots.py   # regenerate the images above
 ```
 
+The checks also run on GitHub Actions for every push and pull request.
+
 ## Data sources
 
 The land outlines in `parallel-plots-world.js` are from
-[Natural Earth](https://www.naturalearthdata.com). The Nobel data is from the
-[Nobel Prize API](https://www.nobelprize.org/about/developer-zone-2/). The
+[Natural Earth](https://www.naturalearthdata.com) (public domain). The Nobel
+data is from the
+[Nobel Prize API](https://www.nobelprize.org/about/developer-zone-2/) (CC0).
+The household inventory is made up. The
 films in `examples/data/movielens.js` are from
 [MovieLens](https://grouplens.org/datasets/movielens/) ml-latest-small
 (GroupLens Research), for research use only; publications must cite F. M.
 Harper and J. A. Konstan, *The MovieLens Datasets: History and Context*, ACM
 TiiS 5(4), 2015 (see
 [`examples/data/MOVIELENS-LICENSE.txt`](examples/data/MOVIELENS-LICENSE.txt)).
+
+## License
+
+The code is under the [MIT License](LICENSE). The vendored d3
+(`vendor/d3.min.js`, also bundled into the Streamlit component) is under the
+ISC License, see [`vendor/d3-LICENSE`](vendor/d3-LICENSE). The example data
+keeps its own terms (see Data sources): in particular, the MovieLens data is
+not MIT-licensed and may not be used commercially.

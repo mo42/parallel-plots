@@ -1,0 +1,38 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Browser checks
+        run: python test/check.py
+
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the Streamlit component
+        run: |
+          pip install build
+          python -m build
+      - name: Install and import the wheel
+        run: |
+          pip install dist/*.whl
+          cd /tmp && python -c "import streamlit_parallel_plots, pathlib; d = pathlib.Path(streamlit_parallel_plots.__file__).parent / 'frontend'; assert all((d / f).exists() for f in ['index.html', 'bridge.js', 'parallel-plots.js', 'parallel-plots.css', 'parallel-plots-world.js', 'd3.min.js']), sorted(p.name for p in d.iterdir())"

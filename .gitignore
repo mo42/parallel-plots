@@ -5,3 +5,10 @@ __pycache__/
 # Copied from the repository root by streamlit_parallel_plots on import
 /streamlit_parallel_plots/frontend/parallel-plots*
 /streamlit_parallel_plots/frontend/d3.min.js
+# Python builds and environments
+/dist/
+/build/
+*.egg-info/
+.venv/
+# Local Claude Code settings
+.claude/settings.local.json
