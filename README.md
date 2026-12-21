@@ -52,7 +52,9 @@ explaining one.
   tangle of colours. The bands keep the colours (stacked histograms, pies
   on maps), and dense lines get lighter so overlaps read as density.
 - **Filtering.** Click segments or ribbons, brush histograms, draw boxes on
-  maps. Filters on different columns combine with AND.
+  maps. Filters on different columns combine with AND. Clicking *Other*
+  opens the categories it merges in an indented band below, coloured, with
+  everything else grey.
 - **Readable at any size.** Lines for a few hundred rows; bundles and
   ribbons for thousands. The `adaptive` design picks per pair of bands.
 - **Fewer crossings.** Categories are ordered to minimise crossings. Next to
@@ -141,7 +143,7 @@ of strings as categories. Ids and nearly unique fields (names) are skipped.
 | `colorBy` | first category | Key of the column that colours the rows (segments, histograms, map points and ribbons between categories), or `null`. |
 | `design` | `'hybrid'` | `'hybrid'`, `'lines'`, `'ribbons'`, `'bundled'` or `'adaptive'`. |
 | `designSelector` | `false` | Show a menu to switch designs. |
-| `maxCategories` | `10` | Rarer categories are merged into *Other*. |
+| `maxCategories` | `10` | Rarer categories are merged into *Other*. Selecting *Other* opens an indented band below it with the categories it merges (nested for further *Other*s), which takes over the colours if its parent had them. |
 | `segmentOrder` | `'crossings'` | Or `'size'` (most frequent first). |
 | `projection` | `'equirectangular'` | Or `'equalEarth'` (equal-area) for maps. |
 | `id`, `describe` | index, `name` | `(item, i) =>` a stable id, and a tooltip heading. |

@@ -277,10 +277,41 @@ def main():
                band[1][-1][1] == 325 - rare and band[1][0][1] >= band[1][2][1],
                f"Other: breakdown shows the largest rare categories ({band})")
         check_geometry(page, "Other breakdown")
+        # The breakdown takes over the colours of its parent: its largest
+        # categories are coloured, the rest of the items grey.
+        handover = page.evaluate("""(() => {
+          const rows = [...document.querySelectorAll('g.parallel-plots-row')]
+          const swatches = [...document.querySelectorAll('.parallel-plots-legend-entry')].map(e => [
+            e.textContent, getComputedStyle(e.querySelector('.parallel-plots-swatch')).backgroundColor])
+          const grey = c => { const [r, g, b] = c.match(/\\d+/g).map(Number); return Math.max(r, g, b) - Math.min(r, g, b) < 30 }
+          // Items in a rare category and another one keep their colour there.
+          const legend = new Set(swatches.map(([, c]) => c))
+          const parentFills = [...rows[0].querySelectorAll('g.parallel-plots-segment')].slice(0, 3)
+            .flatMap(g => [...g.querySelectorAll('rect.parallel-plots-segment-fill')]
+              .map(r => [getComputedStyle(r).fill, +r.getAttribute('width')]))
+          const greyWidth = parentFills.filter(([c]) => grey(c)).reduce((a, [, w]) => a + w, 0)
+          const allWidth = parentFills.reduce((a, [, w]) => a + w, 0)
+          const legendTitle = document.querySelector('.parallel-plots-legend-title').textContent
+          return { colorBy: plots.getState().colorBy, title: legendTitle,
+                   coloured: swatches.slice(0, 3).every(([, c]) => !grey(c)), rest: swatches.slice(3).every(([, c]) => grey(c)),
+                   parentGrey: parentFills.length > 0 && parentFills.every(([c]) => grey(c) || legend.has(c)) && greyWidth > allWidth / 2 }
+        })()""")
+        expect(handover["colorBy"] == "category\0other" and handover["title"].startswith("Colour: Category › Other") and
+               handover["coloured"] and handover["rest"] and handover["parentGrey"],
+               f"Other: the breakdown takes over the colours, the rest grey ({handover})")
         click_other(page, "category\0other")
         page.wait_for_timeout(700)
         keys = page.evaluate(keys_js)
         expect(keys[:3] == ["category", "category\0other", "category\0other\0other"], f"Other: nested breakdown ({keys})")
+        indent = page.evaluate("""(() => {
+          const rows = [...document.querySelectorAll('g.parallel-plots-row')].map(e => e.__data__)
+          return { x0: rows.slice(0, 4).map(r => r.x0), label: [...document.querySelectorAll('g.parallel-plots-row')].slice(0, 3)
+            .map(e => +e.querySelector('.parallel-plots-label-text').getAttribute('x')), colorBy: plots.getState().colorBy }
+        })()""")
+        x0, lx = indent["x0"], indent["label"]
+        expect(x0[1] - x0[0] == 24 and x0[2] - x0[1] == 24 and x0[3] == x0[0] and lx[0] < lx[1] < lx[2] and
+               indent["colorBy"] == "category\0other\0other",
+               f"Other: breakdowns indented per level, colours passed down ({indent})")
         check_geometry(page, "nested Other breakdown")
         page.locator("g.parallel-plots-row").nth(2).locator("g.parallel-plots-segment").nth(0).dispatch_event("click")
         page.evaluate("plots.setSegmentOrder('size')")
@@ -293,8 +324,8 @@ def main():
         click_other(page, "category")
         page.wait_for_timeout(700)
         st = page.evaluate("plots.getState()")
-        expect(st["active"] == ["category", "room", "value"] and not st["filters"],
-               f"Other deselected: breakdowns and their filters gone ({st})")
+        expect(st["active"] == ["category", "room", "value"] and not st["filters"] and st["colorBy"] == "category",
+               f"Other deselected: breakdowns and their filters gone, colours back ({st})")
         expect(not page.errors, f"Other breakdown: no errors {page.errors}")
         page.close()
 
